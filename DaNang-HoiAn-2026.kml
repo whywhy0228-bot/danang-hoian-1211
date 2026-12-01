@@ -45,6 +45,12 @@
     </IconStyle>
     <LabelStyle><scale>0.8</scale></LabelStyle>
   </Style>
+  <Style id="s_住宿">
+    <IconStyle><color>fff1c40f</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blue-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
   <Folder><name>D1 12/7 峴港</name>
     <Placemark>
       <name>Bếp Cuốn Đà Nẵng ★★★</name>
@@ -75,6 +81,12 @@
       <description><![CDATA[<b>Da Nang</b><br/>越南連鎖，椰子咖啡 signature。行到邊都有一間，唔使特登去。<br/><a href="https://www.google.com/maps/search/?api=1&query=C%E1%BB%99ng%20C%C3%A0%20Ph%C3%AA%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_咖啡</styleUrl>
       <Point><coordinates>108.224971,16.069025,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Le Sands Oceanfront Danang Hotel ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>28 Võ Nguyên Giáp, Sơn Trà。就喺美溪海灘上，房價約 HK$460-600／晚。機場 7.5km（Grab 約 20 分鐘，120-150k）。注意：呢段係美溪最旺嘅一段，公眾沙灘人多，用酒店泳池／私人段好過。<br/><a href="https://www.google.com/maps/search/?api=1&query=Le%20Sands%20Oceanfront%20Danang%20Hotel%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_住宿</styleUrl>
+      <Point><coordinates>108.248375,16.086163,0</coordinates></Point>
     </Placemark>
   </Folder>
   <Folder><name>D2 12/8 峴港</name>
@@ -169,6 +181,12 @@
       <description><![CDATA[<b>Hoi An</b><br/>入古城費 120k VND（5 個景點）。夜晚燈籠全開，懷河放水燈。注意：農曆 14 號嘅「燈籠節」係 12/22，你唔啱；12/3-6 嘅國際燈籠節都完咗。<br/><a href="https://www.google.com/maps/search/?api=1&query=Hoi%20An%20Old%20Town%20%E6%9C%83%E5%AE%89%E5%8F%A4%E5%9F%8E%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_景點</styleUrl>
       <Point><coordinates>108.328663,15.877129,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Hotel Royal Hoi An - The Legacy by the River ★★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>39 Đào Duy Từ。行去古城 12-15 分鐘（1km），沿河邊行好舒服。夜晚返酒店嗌 Grab 30-40k。<br/><a href="https://www.google.com/maps/search/?api=1&query=Hotel%20Royal%20Hoi%20An%20-%20The%20Legacy%20by%20the%20River%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_住宿</styleUrl>
+      <Point><coordinates>108.319842,15.876671,0</coordinates></Point>
     </Placemark>
   </Folder>
   <Folder><name>D4 12/10 會安</name>

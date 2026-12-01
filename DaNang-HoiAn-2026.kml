@@ -51,6 +51,12 @@
     </IconStyle>
     <LabelStyle><scale>0.8</scale></LabelStyle>
   </Style>
+  <Style id="s_酒吧">
+    <IconStyle><color>ffe91e63</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blue-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
   <Folder><name>D1 12/7 峴港</name>
     <Placemark>
       <name>Bếp Cuốn Đà Nẵng ★★★</name>
@@ -87,6 +93,12 @@
       <description><![CDATA[<b>Da Nang</b><br/>28 Võ Nguyên Giáp, Sơn Trà。就喺美溪海灘上，房價約 HK$460-600／晚。機場 7.5km（Grab 約 20 分鐘，120-150k）。注意：呢段係美溪最旺嘅一段，公眾沙灘人多，用酒店泳池／私人段好過。<br/><a href="https://www.google.com/maps/search/?api=1&query=Le%20Sands%20Oceanfront%20Danang%20Hotel%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_住宿</styleUrl>
       <Point><coordinates>108.248375,16.086163,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Chùa Linh Ứng 靈應寺（山茶半島） ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>免費，6:00-18:00，建議 17:00 前到。67 米高觀音像，一邊山一邊海，係峴港最靚嘅免費景。由 Le Sands 只需 8 分鐘車程。<br/><a href="https://www.google.com/maps/search/?api=1&query=Ch%C3%B9a%20Linh%20%E1%BB%A8ng%20%E9%9D%88%E6%87%89%E5%AF%BA%EF%BC%88%E5%B1%B1%E8%8C%B6%E5%8D%8A%E5%B3%B6%EF%BC%89%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_景點</styleUrl>
+      <Point><coordinates>108.278411,16.100157,0</coordinates></Point>
     </Placemark>
   </Folder>
   <Folder><name>D2 12/8 峴港</name>
@@ -150,6 +162,12 @@
       <styleUrl>#s_購物</styleUrl>
       <Point><coordinates>108.224389,16.068261,0</coordinates></Point>
     </Placemark>
+    <Placemark>
+      <name>Sky36 ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>Novotel 36 樓，峴港最高天台吧。17:00-19:00 睇日落最靚，21:00 後變 DJ 場（想靜就早去）。一杯雞尾酒約 250-350k。<br/><a href="https://www.google.com/maps/search/?api=1&query=Sky36%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_酒吧</styleUrl>
+      <Point><coordinates>108.223835,16.077186,0</coordinates></Point>
+    </Placemark>
   </Folder>
   <Folder><name>D3 12/9 美山→會安</name>
     <Placemark>
@@ -208,6 +226,24 @@
       <styleUrl>#s_景點</styleUrl>
       <Point><coordinates>108.3394,15.9117,0</coordinates></Point>
     </Placemark>
+    <Placemark>
+      <name>Herbal Spa Hoi An ★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>139 Phan Châu Trinh，古城邊。越式傳統按摩，價錢中檔。行完古城直接入去。<br/><a href="https://www.google.com/maps/search/?api=1&query=Herbal%20Spa%20Hoi%20An%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_按摩</styleUrl>
+      <Point><coordinates>108.324019,15.878408,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Hoi An Memories Land（實景騷） ★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>每晚 20:00，約 60 分鐘，戶外大型實景演出。ECO 485k／HIGH 655k（約 HK$150／200）。想睇文藝演出就訂，落雨會影響觀感。<br/><a href="https://www.google.com/maps/search/?api=1&query=Hoi%20An%20Memories%20Land%EF%BC%88%E5%AF%A6%E6%99%AF%E9%A8%B7%EF%BC%89%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_體驗</styleUrl>
+      <Point><coordinates>108.340736,15.876904,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Tra Que 蔬菜村 ★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>由酒店踩單車 15 分鐘（酒店有免費單車）。香草田＋農村生活，好 chill，唔使門票（入場 30k）。<br/><a href="https://www.google.com/maps/search/?api=1&query=Tra%20Que%20%E8%94%AC%E8%8F%9C%E6%9D%91%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_體驗</styleUrl>
+      <Point><coordinates>108.337735,15.902179,0</coordinates></Point>
+    </Placemark>
   </Folder>
   <Folder><name>D5 12/11 會安→機場</name>
     <Placemark>
@@ -241,6 +277,12 @@
       <description><![CDATA[<b>Da Nang</b><br/>60 分鐘全身約 HK$175。<br/><a href="https://www.google.com/maps/search/?api=1&query=Nguon%20Spa%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_按摩</styleUrl>
       <Point><coordinates>108.244096,16.049064,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Bảo tàng Điêu khắc Chăm 占婆博物館 ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>2 đường 2 Tháng 9。7:00-17:00，門票 60k。占婆王國石雕，中越最靚嘅博物館，落雨最佳 backup。<br/><a href="https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o%20t%C3%A0ng%20%C4%90i%C3%AAu%20kh%E1%BA%AFc%20Ch%C4%83m%20%E5%8D%A0%E5%A9%86%E5%8D%9A%E7%89%A9%E9%A4%A8%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_景點</styleUrl>
+      <Point><coordinates>108.223084,16.060121,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>Nén Danang ★★</name>

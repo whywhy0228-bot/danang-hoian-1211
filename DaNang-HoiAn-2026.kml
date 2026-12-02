@@ -177,6 +177,12 @@
       <Point><coordinates>108.119315,15.768782,0</coordinates></Point>
     </Placemark>
     <Placemark>
+      <name>The Hangart（工作坊） ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>KM0 Thanh Niên／Lạc Long Quân, Điện Bàn Đông（The Luxury Collection Danang 內）。Café 07:00 起、工作坊 09:30 起、18:00 關門。15 種工作坊 285k-950k：精油＋足浴按摩 90 分鐘 555k、咖啡＋畫畫 395k、Dó 紙燈籠 555-655k。訂：thehangart.com/booking.html，+84 866 411 579。<br/><a href="https://www.google.com/maps/search/?api=1&query=The%20Hangart%EF%BC%88%E5%B7%A5%E4%BD%9C%E5%9D%8A%EF%BC%89%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_體驗</styleUrl>
+      <Point><coordinates>108.2871827,15.9646538,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
       <name>Morning Glory Signature ★★</name>
       <description><![CDATA[<b>Hoi An</b><br/>41 Nguyễn Phúc Chu。會安最出名餐廳之一，三層唔使等位。高樓麵同白玫瑰餃子一般，其他越南菜好食。<br/><a href="https://www.google.com/maps/search/?api=1&query=Morning%20Glory%20Signature%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_食</styleUrl>
@@ -233,10 +239,10 @@
       <Point><coordinates>108.324658,15.881822,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>Hoi An Memories Land（實景騷） ★</name>
-      <description><![CDATA[<b>Hoi An</b><br/>200 Nguyễn Tri Phương。20:00-21:00，星期二休演。現場 ECO 600k／HIGH 750k／VIP 1.2M，官網網上訂不時有折扣。落雨會影響觀感。<br/><a href="https://www.google.com/maps/search/?api=1&query=Hoi%20An%20Memories%20Land%EF%BC%88%E5%AF%A6%E6%99%AF%E9%A8%B7%EF%BC%89%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <name>Hoi An Memories Land（會安回憶秀） ★★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>200 Nguyễn Tri Phương, Cẩm Nam。演出 20:00-21:00，園區 16:00-22:00，星期二休演。現場 ECO 600k／HIGH 750k／VIP 1.2M；KKday HK$163 起（10% off，2 天前免費取消）。憑證到正門外售票櫃位換紙本票，19:00 到、19:40 入場。ECO 露天，HIGH 兩排有遮雨棚，VIP 有頂篷。<br/><a href="https://www.google.com/maps/search/?api=1&query=Hoi%20An%20Memories%20Land%EF%BC%88%E6%9C%83%E5%AE%89%E5%9B%9E%E6%86%B6%E7%A7%80%EF%BC%89%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_體驗</styleUrl>
-      <Point><coordinates>108.338742,15.874976,0</coordinates></Point>
+      <Point><coordinates>108.339981,15.875062,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>Tra Que 蔬菜村 ★</name>

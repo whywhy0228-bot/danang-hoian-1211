@@ -1,6 +1,14 @@
 <!doctype html><html lang="zh-HK"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>懶人包｜峴港會安 12/7-11</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f1012">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="峴港會安">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-180.png">
+<meta property="og:title" content="峴港・會安 5 日｜12/7-11">
+<meta property="og:description" content="行程、地圖、預算、簽證同緊急資料，全部核實過，離線都睇得到。">
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#0f1012;color:#eceff1;font-family:-apple-system,BlinkMacSystemFont,'PingFang HK','Noto Sans TC',sans-serif;
@@ -27,7 +35,17 @@ tr:nth-child(even) td{background:#14171b}
 blockquote{margin:14px 0;padding:10px 14px;border-left:3px solid #ffd166;background:#171a1e;border-radius:0 8px 8px 0;color:#cfd6dc}
 .top{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}
 .top a{text-decoration:none;background:#14171b;border:1px solid #2a2e34;border-radius:10px;padding:9px 12px;font-size:13px}
-</style></head><body><div class="wrap"><div class="nav"><a href="./" class="on">懶人包</a><a href="guide.html" class="">詳細攻略</a><a href="places.html" class="">地圖 42</a></div><h1>峴港·會安 懶人包</h1>
+.bar{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:#8a949d;padding:6px 2px 0}
+.bar #countdown{color:#ffd166}
+.conv{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#14171b;border:1px solid #2a2e34;
+      border-radius:12px;padding:12px;margin:22px 0 2px;font-size:13px}
+.conv label{color:#cfd6dc;display:flex;align-items:center;gap:8px}
+.conv input{width:110px;background:#0f1012;border:1px solid #2a2e34;color:#fff;border-radius:8px;padding:7px 9px;font-size:15px}
+.conv output{color:#7ee0c0;font-weight:700;font-size:16px;font-variant-numeric:tabular-nums}
+.conv small{color:#7c858d;font-size:11.5px;flex-basis:100%}
+h2.today{border-left-color:#7ee0c0;color:#7ee0c0}
+a.live{background:#7ee0c0;color:#111;border-color:#7ee0c0;font-weight:700}
+</style></head><body><div class="wrap"><div class="nav"><a href="./" class="on">懶人包</a><a href="guide.html" class="">詳細攻略</a><a href="places.html" class="">地圖 42</a></div><div class="bar"><span id="vnclock">越南 --:--</span><span id="countdown"></span></div><div class="top"><a href="峴港會安-攻略.pdf">📄 攻略 PDF</a><a href="DaNang-HoiAn-2026.kml">🗺 KML 42 pin</a><a href="places.html">📍 逐日地圖</a></div><h1>峴港·會安 懶人包</h1>
 <p><strong>12/7（一）– 12/11（五）｜2 人</strong></p>
 <p>🏨 Le Sands Oceanfront（峴港 7–9）→ Hotel Royal Hoi An（會安 9–11）<br />
 ✈️ 12/7 10:45 香港飛｜12/11 約 18:20 返，21:30 到港</p>
@@ -166,5 +184,28 @@ blockquote{margin:14px 0;padding:10px 14px;border-left:3px solid #ffd166;backgro
 <ul>
 <li><a href="guide.html"><strong>詳細攻略</strong></a>｜逐日時間表、餐廳分析、預算、打包清單、落雨 Plan B</li>
 <li><a href="places.html"><strong>Google Maps 地圖</strong></a>｜42 個 pin ＋每日一按路線（酒店 → 景點 → 返酒店）</li>
-<li><a href="峴港會安-攻略.pdf">下載 PDF</a>｜離線都睇得（10 頁）</li>
-</ul></div></body></html>
+<li><a href="峴港會安-攻略.pdf">下載 PDF</a>｜A4 排版，飛機上／冇訊號都睇得</li>
+<li><strong>離線用法</strong>：Safari 開呢個網頁 → 分享 → 加到主畫面。之後美山、五行山收唔到訊號都開得到，PDF 同地圖 pin 已經 cache 喺部機</li>
+</ul><div class="conv"><label>唱錢速算 <input id="hkd" type="number" inputmode="decimal" step="50" placeholder="HK$"></label><output id="vnd">—</output><small>按 3,200 估算（實際 3,150–3,250）</small></div><script>
+(function(){
+  var tz='Asia/Ho_Chi_Minh';
+  function vnDate(){return new Intl.DateTimeFormat('en-CA',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());}
+  function vnTime(){return new Intl.DateTimeFormat('en-GB',{timeZone:tz,hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date());}
+  var clock=document.getElementById('vnclock');
+  if(clock){var tick=function(){clock.textContent='越南 '+vnTime();};tick();setInterval(tick,30000);}
+  var cd=document.getElementById('countdown');
+  if(cd){var start=new Date('2026-12-07T00:00:00+08:00');
+    var d=Math.ceil((start-new Date())/86400000);
+    if(d>0){cd.textContent='距離出發 '+d+' 日';}
+    else if(d>-5){cd.textContent='行程第 '+(1-d)+' 日';}
+    else{cd.textContent='行程已完結';}}
+  var h=document.getElementById('hkd'), v=document.getElementById('vnd');
+  if(h&&v){var conv=function(){var n=parseFloat(h.value);v.textContent=isNaN(n)?'—':Math.round(n*3200).toLocaleString('en-US')+' đ';};h.addEventListener('input',conv);conv();}
+  var days={'2026-12-07':'d1','2026-12-08':'d2','2026-12-09':'d3','2026-12-10':'d4','2026-12-11':'d5'};
+  var id=days[vnDate()];
+  if(id){var el=document.getElementById(id);
+    if(el){el.classList.add('today');var pill=document.querySelector('a[href="#'+id+'"]');if(pill){pill.classList.add('live');}}
+    var bar=document.getElementById('nowbar');if(bar){bar.textContent='今日行程 · '+vnDate()+'（越南時間）';bar.hidden=false;}}
+  if('serviceWorker' in navigator && location.protocol==='https:'){navigator.serviceWorker.register('sw.js').catch(function(){});}
+})();
+</script></div></body></html>

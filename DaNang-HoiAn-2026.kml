@@ -104,7 +104,7 @@
   <Folder><name>D2 12/8 峴港</name>
     <Placemark>
       <name>Ngũ Hành Sơn 五行山 ★★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>入口喺 Huyền Trân Công Chúa（玻璃電梯）。門票 40k＋電梯單程 15k／來回 30k。7:00-17:30。預 2-2.5 小時：洞窟＋佛塔＋大理石工藝。早上 8-9 點去避太陽。<br/><a href="https://www.google.com/maps/search/?api=1&query=Ng%C5%A9%20H%C3%A0nh%20S%C6%A1n%20%E4%BA%94%E8%A1%8C%E5%B1%B1%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Da Nang</b><br/>入口喺 Huyền Trân Công Chúa（玻璃電梯）。門票 40k＋電梯單程 15k／來回 30k＋Âm Phủ 地獄洞 20k（另計，一人全包 90k）。07:00-17:00，17:00 停售票。預 2-2.5 小時：洞窟＋佛塔＋大理石工藝。早上 8-9 點去避太陽。<br/><a href="https://www.google.com/maps/search/?api=1&query=Ng%C5%A9%20H%C3%A0nh%20S%C6%A1n%20%E4%BA%94%E8%A1%8C%E5%B1%B1%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_景點</styleUrl>
       <Point><coordinates>108.26437,16.003244,0</coordinates></Point>
     </Placemark>
@@ -164,7 +164,7 @@
     </Placemark>
     <Placemark>
       <name>Sky36 ★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>34-36 Bạch Đằng（Novotel 36 樓），峴港最高天台吧。18:00-02:00；17:30-19:00 睇日落最靚，21:00 後變 DJ 場（想靜就早去）。一杯雞尾酒約 250-350k。<br/><a href="https://www.google.com/maps/search/?api=1&query=Sky36%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Da Nang</b><br/>34-36 Bạch Đằng（Novotel 36 樓），峴港最高天台吧。18:00 開門至 02:00；12 月日落約 17:15，18:00 去到係夜景，21:00 後變 DJ 場（想靜就早去）。一杯雞尾酒約 250-350k。<br/><a href="https://www.google.com/maps/search/?api=1&query=Sky36%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_酒吧</styleUrl>
       <Point><coordinates>108.223835,16.077186,0</coordinates></Point>
     </Placemark>
@@ -190,7 +190,7 @@
     </Placemark>
     <Placemark>
       <name>椰子船 Cẩm Thanh ★★★</name>
-      <description><![CDATA[<b>Hoi An</b><br/>Rừng Dừa Bảy Mẫu（椰林七畝）。拼船 150-200k／人（HK$45-60），包船 400-600k，另加森林入場 30k。50-60 分鐘，加錢玩 60 秒自轉。黃昏去最靚。<br/><a href="https://www.google.com/maps/search/?api=1&query=%E6%A4%B0%E5%AD%90%E8%88%B9%20C%E1%BA%A9m%20Thanh%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Hoi An</b><br/>Rừng Dừa Bảy Mẫu（椰林七畝）。船費 150k／隻（2 人、45 分鐘）／180k（60 分鐘），另加森林入場 30k／人。加錢玩 60 秒自轉。黃昏去最靚。<br/><a href="https://www.google.com/maps/search/?api=1&query=%E6%A4%B0%E5%AD%90%E8%88%B9%20C%E1%BA%A9m%20Thanh%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_體驗</styleUrl>
       <Point><coordinates>108.376803,15.876106,0</coordinates></Point>
     </Placemark>
@@ -234,7 +234,7 @@
     </Placemark>
     <Placemark>
       <name>Hoi An Memories Land（實景騷） ★</name>
-      <description><![CDATA[<b>Hoi An</b><br/>200 Nguyễn Tri Phương。每晚 20:00-21:00，戶外大型實景演出。官網網上價 ECO 540k／HIGH 675k（現場 600k／750k）。落雨會影響觀感。<br/><a href="https://www.google.com/maps/search/?api=1&query=Hoi%20An%20Memories%20Land%EF%BC%88%E5%AF%A6%E6%99%AF%E9%A8%B7%EF%BC%89%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Hoi An</b><br/>200 Nguyễn Tri Phương。20:00-21:00，星期二休演。現場 ECO 600k／HIGH 750k／VIP 1.2M，官網網上訂不時有折扣。落雨會影響觀感。<br/><a href="https://www.google.com/maps/search/?api=1&query=Hoi%20An%20Memories%20Land%EF%BC%88%E5%AF%A6%E6%99%AF%E9%A8%B7%EF%BC%89%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_體驗</styleUrl>
       <Point><coordinates>108.338742,15.874976,0</coordinates></Point>
     </Placemark>
@@ -280,7 +280,7 @@
     </Placemark>
     <Placemark>
       <name>Bảo tàng Điêu khắc Chăm 占婆博物館 ★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>02 đường 2 Tháng 9。7:00-17:00，門票 50k（博物館官方公告價）。占婆王國石雕，中越最靚嘅博物館，落雨最佳 backup。<br/><a href="https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o%20t%C3%A0ng%20%C4%90i%C3%AAu%20kh%E1%BA%AFc%20Ch%C4%83m%20%E5%8D%A0%E5%A9%86%E5%8D%9A%E7%89%A9%E9%A4%A8%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Da Nang</b><br/>02 đường 2 Tháng 9。7:00-17:00，門票 60k（博物館官網 2026 價）。占婆王國石雕，中越最靚嘅博物館，落雨最佳 backup。<br/><a href="https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o%20t%C3%A0ng%20%C4%90i%C3%AAu%20kh%E1%BA%AFc%20Ch%C4%83m%20%E5%8D%A0%E5%A9%86%E5%8D%9A%E7%89%A9%E9%A4%A8%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_景點</styleUrl>
       <Point><coordinates>108.223084,16.060121,0</coordinates></Point>
     </Placemark>

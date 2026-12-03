@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>峴港・會安 2026/12/7-11</name>
-  <description>由 17 條 IG reel 抽出嘅地點。★=必去 ★★=推薦 ★★★=唔去唔得</description>
+  <description>由 19 條 IG reel 抽出嘅地點。★=必去 ★★=推薦 ★★★=唔去唔得</description>
   <Style id="s_食">
     <IconStyle><color>ffe74c3c</color><scale>1.0</scale>
       <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blue-blank.png</href></Icon>
@@ -89,6 +89,18 @@
       <Point><coordinates>108.224971,16.069025,0</coordinates></Point>
     </Placemark>
     <Placemark>
+      <name>Tân Coffee（248 Hồ Nghinh） ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>248 Hồ Nghinh（安海郡）。順化過江龍 tan. 分店，4.4 分，08:00-22:00，鹽咖啡 35k、椰子咖啡 49k。酒店行路 25 分鐘／Grab 6 分鐘。另一間喺 10 Nguyễn Thiện Thuật（海洲郡）。<br/><a href="https://www.google.com/maps/search/?api=1&query=T%C3%A2n%20Coffee%EF%BC%88248%20H%E1%BB%93%20Nghinh%EF%BC%89%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_咖啡</styleUrl>
+      <Point><coordinates>108.243072,16.065935,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Cửa Ngõ Café ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>65/115 Tô Hiến Thành, An Hải。4.7 分，06:30 開，摩洛哥風打卡，飲品 45-65k。Bếp Cuốn 行 4 分鐘。<br/><a href="https://www.google.com/maps/search/?api=1&query=C%E1%BB%ADa%20Ng%C3%B5%20Caf%C3%A9%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_咖啡</styleUrl>
+      <Point><coordinates>108.24456,16.05956,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
       <name>Le Sands Oceanfront Danang Hotel ★★★</name>
       <description><![CDATA[<b>Da Nang</b><br/>28 Võ Nguyên Giáp, Sơn Trà。就喺美溪海灘上，房價約 HK$460-600／晚。機場 7.5km（Grab 約 20 分鐘，120-150k）。注意：呢段係美溪最旺嘅一段，公眾沙灘人多，用酒店泳池／私人段好過。<br/><a href="https://www.google.com/maps/search/?api=1&query=Le%20Sands%20Oceanfront%20Danang%20Hotel%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_住宿</styleUrl>
@@ -163,6 +175,30 @@
       <Point><coordinates>108.224389,16.068261,0</coordinates></Point>
     </Placemark>
     <Placemark>
+      <name>Nhà hàng Mr.Anh ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>340 Ông Ích Khiêm, Thanh Khê。4.8 分，10:30-22:00，本地越菜，多家庭客，環境樸實。+84 934 951 751。兩人大約 HK$300-400。<br/><a href="https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20h%C3%A0ng%20Mr.Anh%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_食</styleUrl>
+      <Point><coordinates>108.213784,16.067769,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Classic Coffee Class 咖啡工作坊 ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>436 Ngô Quyền, An Hải（離 Le Sands 只 800 米）。90 分鐘英文班，4 種越南咖啡：phin 滴漏、蛋咖啡、鹽咖啡。Standard 450k／人（約 HK$137），Private 1.8M／2 人。每日 4 場：08:00／10:30／13:00／15:30。classiccoffeeclass.com 訂，+84 799 949 962。Google 5.0。<br/><a href="https://www.google.com/maps/search/?api=1&query=Classic%20Coffee%20Class%20%E5%92%96%E5%95%A1%E5%B7%A5%E4%BD%9C%E5%9D%8A%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_體驗</styleUrl>
+      <Point><coordinates>108.2401726,16.0866035,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Bún Bò Bà Rơi ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>5 Phan Thành Tài, Hòa Cường。MICHELIN Bib Gourmand 2026，06:00 開，賣完收，35-55k 一碗。+84 899 868 601。<br/><a href="https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20B%C3%B2%20B%C3%A0%20R%C6%A1i%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_食</styleUrl>
+      <Point><coordinates>108.22144,16.05369,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Thìa Gỗ ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>53 Phan Thúc Duyện, Ngũ Hành Sơn。4.7 分，10:00 開。河粉、春卷、越式煎餅，人均約 HK$90。同 Phin Coffee Class 隔籬。<br/><a href="https://www.google.com/maps/search/?api=1&query=Th%C3%ACa%20G%E1%BB%97%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_食</styleUrl>
+      <Point><coordinates>108.24156,16.05294,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
       <name>Sky36 ★★</name>
       <description><![CDATA[<b>Da Nang</b><br/>34-36 Bạch Đằng（Novotel 36 樓），峴港最高天台吧。18:00 開門至 02:00；12 月日落約 17:15，18:00 去到係夜景，21:00 後變 DJ 場（想靜就早去）。一杯雞尾酒約 250-350k。<br/><a href="https://www.google.com/maps/search/?api=1&query=Sky36%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_酒吧</styleUrl>
@@ -178,7 +214,7 @@
     </Placemark>
     <Placemark>
       <name>The Hangart（工作坊） ★★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>KM0 Thanh Niên／Lạc Long Quân, Điện Bàn Đông（The Luxury Collection Danang 內）。Café 07:00 起、工作坊 09:30 起、18:00 關門。15 種工作坊 285k-950k：精油＋足浴按摩 90 分鐘 555k、咖啡＋畫畫 395k、Dó 紙燈籠 555-655k。訂：thehangart.com/booking.html，+84 866 411 579。<br/><a href="https://www.google.com/maps/search/?api=1&query=The%20Hangart%EF%BC%88%E5%B7%A5%E4%BD%9C%E5%9D%8A%EF%BC%89%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Da Nang</b><br/>KM0 Thanh Niên／Lạc Long Quân, Điện Bàn Đông（The Luxury Collection Danang 內）。Café 07:00 起、工作坊 09:30 起、18:00 關門。**無需預約，walk-in 到場**。足底按摩 550k、紮染 780k，自製紙／筆記簿／刺繡／精油按項目報價（+20 分鐘足底按摩）。想做紮染（2-3 小時）要 11:00 前到。<br/><a href="https://www.google.com/maps/search/?api=1&query=The%20Hangart%EF%BC%88%E5%B7%A5%E4%BD%9C%E5%9D%8A%EF%BC%89%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_體驗</styleUrl>
       <Point><coordinates>108.2871827,15.9646538,0</coordinates></Point>
     </Placemark>
@@ -233,6 +269,30 @@
       <Point><coordinates>108.340649,15.913607,0</coordinates></Point>
     </Placemark>
     <Placemark>
+      <name>Uncle Huân Coffee（Cà Phê Cậu Huân） ★★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>675 Hai Bà Trưng, 會安古城。4.9 分，07:00 開，雞蛋咖啡最出名，一杯 35-45k。+84 905 417 794。<br/><a href="https://www.google.com/maps/search/?api=1&query=Uncle%20Hu%C3%A2n%20Coffee%EF%BC%88C%C3%A0%20Ph%C3%AA%20C%E1%BA%ADu%20Hu%C3%A2n%EF%BC%89%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_咖啡</styleUrl>
+      <Point><coordinates>108.326786,15.878013,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Cao Lầu Không Gian Xanh ★★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>687 Hai Bà Trưng, 會安古城。4.4 分，08:00 開，高樓麵＋廣南麵，人均 HK$40-60。+84 824 046 121。<br/><a href="https://www.google.com/maps/search/?api=1&query=Cao%20L%E1%BA%A7u%20Kh%C3%B4ng%20Gian%20Xanh%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_食</styleUrl>
+      <Point><coordinates>108.32681,15.87731,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>DENOVO SPA ★★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>55 Hoàng Diệu, 會安。4.9 分，09:00-22:00，60 分鐘按腳約 300k（估算）。+84 905 679 904。古城東邊行 10 分鐘。<br/><a href="https://www.google.com/maps/search/?api=1&query=DENOVO%20SPA%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_按摩</styleUrl>
+      <Point><coordinates>108.33319,15.87631,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Mót Hội An 蓮花茶 ★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>150 Trần Phú, Minh An（日本橋向東行 130 米）。每日 09:00-22:00，蓮花／檸檬草涼茶約 25-35k，竹飲管＋新鮮花瓣。古城邊行邊飲。<br/><a href="https://www.google.com/maps/search/?api=1&query=M%C3%B3t%20H%E1%BB%99i%20An%20%E8%93%AE%E8%8A%B1%E8%8C%B6%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_食</styleUrl>
+      <Point><coordinates>108.3272915,15.8771565,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
       <name>Herbal Spa Hoi An ★★</name>
       <description><![CDATA[<b>Hoi An</b><br/>48 Bà Triệu（古城北邊，行 10 分鐘）。越式傳統按摩，價錢中檔，營業至 22:00。<br/><a href="https://www.google.com/maps/search/?api=1&query=Herbal%20Spa%20Hoi%20An%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_按摩</styleUrl>
@@ -270,6 +330,24 @@
       <styleUrl>#s_食</styleUrl>
       <Point><coordinates>108.224885,16.06985,0</coordinates></Point>
     </Placemark>
+    <Placemark>
+      <name>Moments Hoi An ★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>47 Lê Lợi, Old Town。4.5 分，08:00-22:00，門面成片老欖三角梅，招牌 coconut coffee／salt cream coffee（約 45-65k）。夜晚有 live 表演。<br/><a href="https://www.google.com/maps/search/?api=1&query=Moments%20Hoi%20An%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_咖啡</styleUrl>
+      <Point><coordinates>108.3286748,15.877027,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Maison Marou Café Hoi An ★★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>42 Lê Lợi, Old Town。4.7 分，08:00-22:00。越南精品朱古力（Marou），會安限定手工版：越南咖啡、椰奶、腰果、百香果味。手信最穩陣，12 月天氣唔會溶。<br/><a href="https://www.google.com/maps/search/?api=1&query=Maison%20Marou%20Caf%C3%A9%20Hoi%20An%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_購物</styleUrl>
+      <Point><coordinates>108.3284383,15.8781247,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Cơm Gà Hương（Sica 巷） ★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>56/16 Lê Lợi（Sica 巷入面）。薑黃雞飯 35-50k，10:30-14:00／16:30-22:00。 reel 話排隊人多；Google 3.4 分（巷仔檔評價兩極），當小食試，唔好當正餐。<br/><a href="https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20G%C3%A0%20H%C6%B0%C6%A1ng%EF%BC%88Sica%20%E5%B7%B7%EF%BC%89%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_食</styleUrl>
+      <Point><coordinates>108.3280336,15.8778279,0</coordinates></Point>
+    </Placemark>
   </Folder>
   <Folder><name>候補 / 避伏</name>
     <Placemark>
@@ -285,10 +363,34 @@
       <Point><coordinates>108.244096,16.049064,0</coordinates></Point>
     </Placemark>
     <Placemark>
+      <name>Vincom Plaza Ngô Quyền ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>910A Ngô Quyền, An Hải。10:00-22:00，CGV 戲院、溜冰場、超市、90 間商舖。落雨後備，酒店 Grab 10 分鐘。<br/><a href="https://www.google.com/maps/search/?api=1&query=Vincom%20Plaza%20Ng%C3%B4%20Quy%E1%BB%81n%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_購物</styleUrl>
+      <Point><coordinates>108.230259,16.07136,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Roots Plant-Based Café ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>266 Trần Bạch Đằng, Ngũ Hành Sơn。4.7 分素食，07:30 開。食厭酒店早餐嘅後備，但同 08:00 咖啡班會趕。<br/><a href="https://www.google.com/maps/search/?api=1&query=Roots%20Plant-Based%20Caf%C3%A9%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_食</styleUrl>
+      <Point><coordinates>108.24781,16.04869,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Bếp Đỏ Hội An（已結業） </name>
+      <description><![CDATA[<b>Hoi An</b><br/>120 Trần Phú。Google 顯示 **Permanently closed（永久結業）**，2026/12/3 核實。IG reel 介紹嘅外賣法包已經冇咗，唔好去。改食 Madam Khanh 或 Bánh mì Phượng。<br/><a href="https://www.google.com/maps/search/?api=1&query=B%E1%BA%BFp%20%C4%90%E1%BB%8F%20H%E1%BB%99i%20An%EF%BC%88%E5%B7%B2%E7%B5%90%E6%A5%AD%EF%BC%89%2C%20Hoi%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_避</styleUrl>
+      <Point><coordinates>108.3283084,15.8771968,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
       <name>Bảo tàng Điêu khắc Chăm 占婆博物館 ★★</name>
       <description><![CDATA[<b>Da Nang</b><br/>02 đường 2 Tháng 9。7:00-17:00，門票 60k（博物館官網 2026 價）。占婆王國石雕，中越最靚嘅博物館，落雨最佳 backup。<br/><a href="https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o%20t%C3%A0ng%20%C4%90i%C3%AAu%20kh%E1%BA%AFc%20Ch%C4%83m%20%E5%8D%A0%E5%A9%86%E5%8D%9A%E7%89%A9%E9%A4%A8%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_景點</styleUrl>
       <Point><coordinates>108.223084,16.060121,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Phin Coffee Class（後備） ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>25 Trần Khánh Dư, Bắc Mỹ Phú。1.5 小時英文班，US$18／人，每日 08:00／15:30 兩場，最多 8 人。如果 Classic Coffee Class 08:00 場滿，就訂呢間（phincoffeeclass.com）。<br/><a href="https://www.google.com/maps/search/?api=1&query=Phin%20Coffee%20Class%EF%BC%88%E5%BE%8C%E5%82%99%EF%BC%89%2C%20Da%20Nang%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_體驗</styleUrl>
+      <Point><coordinates>108.241007,16.053625,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>Nén Danang ★★</name>

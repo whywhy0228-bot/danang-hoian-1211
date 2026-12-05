@@ -1,0 +1,322 @@
+<!doctype html><html lang="zh-HK"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f1012">
+<title>資料核實｜峴港會安</title><style>
+:root{--bg:#0f1012;--card:#191b1f;--line:#2b2e34;--gold:#ffd166;--mint:#7ee0c0;--txt:#eceff3;--dim:#9aa3ad}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,'Helvetica Neue','Noto Sans TC',sans-serif;line-height:1.65}
+a{color:var(--gold);text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:14px 16px 60px}
+.nav{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 14px;font-size:13px}
+.nav a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 11px;color:var(--gold)}
+.nav a.on{background:var(--gold);color:#111;font-weight:700}
+h1{font-size:23px;margin:6px 0 2px}
+h2{font-size:17px;color:var(--gold);margin:26px 0 8px}
+.sub{color:var(--dim);font-size:13px}
+.hero{width:100%;border-radius:14px;display:block;margin:12px 0 4px;background:#222;min-height:120px}
+.cap{font-size:11px;color:#6f7883;margin:0 0 14px}
+.badge{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px;margin-right:6px}
+.v-must{background:#7ee0c0;color:#10251f}
+.v-yes{background:#ffd166;color:#2a2000}
+.v-meh{background:#3a3f47;color:#dfe4ea}
+.v-skip{background:#5a2323;color:#ffb3b3}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.kv{display:grid;grid-template-columns:76px 1fr;gap:4px 10px;font-size:14px}
+.kv b{color:var(--dim);font-weight:500}
+.quote{border-left:3px solid var(--mint);padding-left:10px;color:#dfe4ea}
+.warn{border-left:3px solid #ff8a8a;background:#241417}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:block}
+.tile img{width:100%;height:104px;object-fit:cover;display:block;background:#222}
+.tile .t{padding:8px 9px;font-size:13px;font-weight:600;color:var(--txt);line-height:1.35}
+.tile .o{font-size:11px;color:var(--dim);padding:0 9px 9px;line-height:1.4}
+.btn{display:block;background:var(--gold);color:#111;text-align:center;font-weight:700;border-radius:10px;padding:10px;margin:16px 0}
+.btn2{display:inline-block;background:var(--card);border:1px solid var(--line);color:var(--gold);border-radius:9px;padding:8px 12px;font-size:13px;margin:4px 6px 0 0}
+.daybox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:12px 0}
+.daybox h3{margin:0 0 6px;font-size:16px}
+.sun{color:#ffd166}.rain{color:#8fb8ff}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:3px 0}
+.tier{display:inline-block;width:26px;height:26px;line-height:26px;text-align:center;border-radius:7px;font-weight:800;margin-right:8px}
+.tS{background:#7ee0c0;color:#0b1a16}.tA{background:#ffd166;color:#2a2000}.tB{background:#3a3f47;color:#dfe4ea}.tC{background:#5a2323;color:#ffb3b3}
+.row{display:flex;align-items:flex-start;gap:8px;padding:9px 0;border-bottom:1px solid #23262b}
+.row:last-child{border:0}
+.small{font-size:12.5px;color:var(--dim)}
+footer{margin-top:34px;border-top:1px solid var(--line);padding-top:12px;font-size:11.5px;color:#6f7883}
+.pc{display:flex;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;margin:8px 0}
+.pcth{flex:0 0 92px}
+.pcth img{width:92px;height:92px;object-fit:cover;border-radius:9px;display:block;background:#222}
+.pci{flex:1;min-width:0}
+.pcn{font-weight:700;color:var(--txt);font-size:15px;display:block;line-height:1.3}
+.pcb{margin:3px 0 2px}
+.pcb .badge{font-size:10.5px;padding:1px 6px}
+.pco{font-size:12.5px;color:var(--dim);margin:2px 0 4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pcf{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:5px}
+.dist{font-size:12px;color:var(--mint)}
+.mm{background:#1d3a32;border:1px solid #2b6;color:#9fe6c4;border-radius:8px;padding:4px 9px;font-size:12px;white-space:nowrap;font-weight:700}
+.tabs{display:flex;gap:6px;margin:12px 0 6px}
+.tabs button{flex:1;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:8px;font-size:14px}
+.tabs button.on{background:var(--gold);color:#111;font-weight:700}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+.chips button{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:5px 11px;font-size:12.5px}
+.chips button.on{background:var(--mint);color:#0b1a16;font-weight:700}
+.chips button:disabled{opacity:.4}
+#geoBtn{width:100%;background:var(--mint);color:#0b1a16;font-weight:800;border:0;border-radius:10px;padding:11px;font-size:15px;margin-bottom:8px}
+</style></head>
+<body><div class="wrap"><div class="nav"><a href="index.html">懶人包</a><a href="guide.html">詳細攻略</a><a href="spots.html">全部景點</a><a href="weather.html">好天/落雨版</a><a href="rank.html">取捨分級</a><a href="audit.html">資料核實</a><a href="places.html">地圖</a></div><h1>資料核實</h1>
+<div class="sub">2026/12/5 用 Google Maps（SerpAPI）逐個查 63 個地點嘅地址、營業時間、結業狀態；票價／工作坊價再對官網。下面列出查詢結果，⚠️ 係今次改正咗嘅位。</div>
+<div class="card"><b>今次改正 11 項</b><ul><li><b>Bếp Cuốn Đà Nẵng</b>：營業時間改 10:30–21:00（原本寫 22:00）</li><li><b>Nhà hàng Mr.Anh</b>：營業時間改 10:30–20:00（原本寫 22:00），晚餐提前到 18:50</li><li><b>The Hangart（手工藝工作坊）</b>：工作坊內容／價錢／預約方式全部改正：精油工作坊 555k、要網上預約</li><li><b>Ngũ Hành Sơn 五行山</b>：開放時間改 07:00–17:30（原本寫 17:00）</li><li><b>Nhà thờ Đà Nẵng 粉紅教堂</b>：開放時間改 08:00–11:30 / 13:30–16:30（原本寫 08:30 開）</li><li><b>Onda Signature Massage</b>：價錢改官網價：90 分鐘 600k 足按／750k 香薰（原本寫 640k）</li><li><b>Hoi An Old Town 會安古城</b>：門票寫清楚：120k（古鎮＋5 景點）／80k（古鎮＋3 景點），純行街唔使票</li><li><b>Heart Spa</b>：地址改 46 Lâm Hoành, Sơn Trà（原本座標錯）</li><li><b>DENOVO SPA</b>：營業時間改 09:00–23:00</li><li><b>椰子船 Cẩm Thanh</b>：價錢標明「reel 數，現場為準」</li><li><b>Bếp Đỏ Hội An（已結業）</b>：結業狀態改「未明」：12/5 已無結業標記但無營業時間</li></ul></div>
+<div class="card"><b>未經官方核實（當參考）</b><ul><li><b>椰子船 Cẩm Thanh</b>：船費 150k／180k＋森林 30k　<span class='small'>營運商多間、官網無價，現場問</span></li><li><b>Bánh mỳ Bà Lan</b>：15:00 開門　<span class='small'>Maps 只有「收 23:00」，開門時間未核實</span></li><li><b>Trees Spa Da Nang</b>：45 分鐘洗頭 HK$40　<span class='small'>reel 實測價，官網無公開</span></li><li><b>懷河小船</b>：170k／隻　<span class='small'>街邊船家，無官方價</span></li><li><b>TO Design</b>：一套 HK$1,200–2,500　<span class='small'>視款式，試身時報價</span></li><li><b>Charm Spa Grand</b>：價錢　<span class='small'>官網無公開價目，要現場／電話問</span></li></ul></div>
+<div class="warn">
+<b>Bếp Cuốn Đà Nẵng</b> <span class="badge v-meh">食</span>
+<div class="small">Bếp Cuốn Đà Nẵng｜31-33 Trần Bạch Đằng, An Hải, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：10:30 AM–9 PM（7 日）　結業標記：無</div>
+<div class="small" style="color:#ffb3b3;margin-top:4px">⚠️ 已改正：營業時間改 10:30–21:00（原本寫 22:00）</div></div><div class="card">
+<b>Bánh mỳ Bà Lan</b> <span class="badge v-meh">食</span>
+<div class="small">Bánh mì Bà Lan｜62 Trưng Nữ Vương, Hải Châu, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：Open · Closes 11 PM　結業標記：無</div>
+</div><div class="card">
+<b>Àla Cafe</b> <span class="badge v-meh">咖啡</span>
+<div class="small">Àla Cafe｜113/27 Nguyễn Chí Thanh, Hải Châu, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：8 AM–5 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Cầu Rồng 龍橋</b> <span class="badge v-meh">景點</span>
+<div class="small">Cầu Rồng｜Da Nang 550000, Vietnam</div>
+<div class="small">Google Maps 時間：—　結業標記：無</div>
+</div><div class="card">
+<b>Cộng Cà Phê</b> <span class="badge v-meh">咖啡</span>
+<div class="small">Cộng Cà Phê｜98-96 Bạch Đằng, Hải Châu, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：Open · Closes 11:30 PM　結業標記：無</div>
+</div><div class="warn">
+<b>Ngũ Hành Sơn 五行山</b> <span class="badge v-meh">景點</span>
+<div class="small">The Marble Mountains｜81 Huyền Trân Công Chúa, Hoà Hải, Ngũ Hành Sơn, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：7 AM–5:30 PM（7 日）　結業標記：無</div>
+<div class="small" style="color:#ffb3b3;margin-top:4px">⚠️ 已改正：開放時間改 07:00–17:30（原本寫 17:00）</div></div><div class="card">
+<b>Mì Quảng 1A</b> <span class="badge v-meh">食</span>
+<div class="small">Mì Quảng 1A｜5 Hải Phòng, Hải Châu, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：6 AM–9 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Phở Bắc Hải</b> <span class="badge v-meh">食</span>
+<div class="small">Phở Bắc Hải｜185 Trần Phú, Hải Châu, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：Open 24 hours　結業標記：無</div>
+</div><div class="warn">
+<b>Nhà thờ Đà Nẵng 粉紅教堂</b> <span class="badge v-meh">景點</span>
+<div class="small">Da Nang Cathedral｜156 Trần Phú, Hải Châu, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：Closed · Opens 8 AM Mon　結業標記：無</div>
+<div class="small" style="color:#ffb3b3;margin-top:4px">⚠️ 已改正：開放時間改 08:00–11:30 / 13:30–16:30（原本寫 08:30 開）</div></div><div class="card">
+<b>Trees Spa Da Nang</b> <span class="badge v-meh">按摩</span>
+<div class="small">Trees Spa Da Nang｜301 D. Đình Nghệ, An Hải, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：9 AM–10 PM（7 日）　結業標記：無</div>
+</div><div class="warn">
+<b>Onda Signature Massage</b> <span class="badge v-meh">按摩</span>
+<div class="small">ONDA SPA｜142 Bạch Đằng, Hải Châu, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：Open · Closes 10 PM　結業標記：無</div>
+<div class="small" style="color:#ffb3b3;margin-top:4px">⚠️ 已改正：價錢改官網價：90 分鐘 600k 足按／750k 香薰（原本寫 640k）</div></div><div class="card">
+<b>Mộc Quán Seafood</b> <span class="badge v-meh">食</span>
+<div class="small">Mộc quán Seafood Đà Nẵng｜26 Tô Hiến Thành, An Hải, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：10:30 AM–10:30 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>XLIII Specialty Coffee</b> <span class="badge v-meh">咖啡</span>
+<div class="small">XLIII Specialty Coffee｜422 Ngô Thì Sĩ, Ngũ Hành Sơn, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：6:30 AM–10:30 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>A Station Coffee</b> <span class="badge v-meh">咖啡</span>
+<div class="small">A STATION COFFEE (Cafe, Matcha &amp; Smoothies)｜D15 An Thượng 34, Ngũ Hành Sơn, Đà Nẵng 50200, Vietnam</div>
+<div class="small">Google Maps 時間：7 AM–7 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Mỹ Sơn Sanctuary 美山聖地</b> <span class="badge v-meh">景點</span>
+<div class="small">My Son｜Thánh địa Mỹ Sơn, Duy Xuyên, Quảng Nam, Vietnam</div>
+<div class="small">Google Maps 時間：Closed · Opens 6 AM Sun　結業標記：無</div>
+</div><div class="warn">
+<b>The Hangart（手工藝工作坊）</b> <span class="badge v-meh">體驗</span>
+<div class="small">The Hangart Danang｜Lạc Long Quân, phường, Điện Bàn Đông, Đà Nẵng 50000, Vietnam</div>
+<div class="small">Google Maps 時間：7 AM–6 PM（7 日）　結業標記：無</div>
+<div class="small" style="color:#ffb3b3;margin-top:4px">⚠️ 已改正：工作坊內容／價錢／預約方式全部改正：精油工作坊 555k、要網上預約</div></div><div class="card">
+<b>Morning Glory Signature</b> <span class="badge v-meh">食</span>
+<div class="small">Morning Glory Signature｜41 Nguyễn Phúc Chu, An Hội, Hội An, Đà Nẵng 560000, Vietnam</div>
+<div class="small">Google Maps 時間：10:30 AM–10:30 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>TO Design and Tailoring</b> <span class="badge v-meh">購物</span>
+<div class="small">TO Design and Tailoring｜45 Phan Châu Trinh, Old Town, Hội An, Đà Nẵng 560000, Vietnam</div>
+<div class="small">Google Maps 時間：Open · Closes 8:30 pm　結業標記：無</div>
+</div><div class="warn">
+<b>椰子船 Cẩm Thanh</b> <span class="badge v-meh">體驗</span>
+<div class="small">Làng Cẩm Thanh - Trải nghiệm làm đèn lồng Hội An｜Tổ 5, Thôn Vạn Lăng, Hội An, Quảng Nam 560000, Vietnam</div>
+<div class="small">Google Maps 時間：8 AM–7 PM（7 日）　結業標記：無</div>
+<div class="small" style="color:#ffb3b3;margin-top:4px">⚠️ 已改正：價錢標明「reel 數，現場為準」</div></div><div class="warn">
+<b>Hoi An Old Town 會安古城</b> <span class="badge v-meh">景點</span>
+<div class="small">Old Town｜Minh An, Hoi An, Da Nang, Vietnam</div>
+<div class="small">Google Maps 時間：—　結業標記：無</div>
+<div class="small" style="color:#ffb3b3;margin-top:4px">⚠️ 已改正：門票寫清楚：120k（古鎮＋5 景點）／80k（古鎮＋3 景點），純行街唔使票</div></div><div class="card">
+<b>Madam Khanh - The Banh Mi Queen</b> <span class="badge v-meh">食</span>
+<div class="small">Madam Khanh - The Banh Mi Queen｜115 Đ. Trần Cao Vân, Hội An, Đà Nẵng, Vietnam</div>
+<div class="small">Google Maps 時間：Closed（1 日） · 6:30 AM–7 PM（6 日）　結業標記：無</div>
+</div><div class="card">
+<b>Hoi An Roastery</b> <span class="badge v-meh">咖啡</span>
+<div class="small">Hoi An Roastery Espresso &amp; Coffee House III｜84 Đ. Trần Cao Vân, Hội An, Đà Nẵng, Vietnam</div>
+<div class="small">Google Maps 時間：Open · Closes 8:30 PM　結業標記：無</div>
+</div><div class="card">
+<b>Chợ Hàn 漢市場</b> <span class="badge v-meh">購物</span>
+<div class="small">Han Market｜119 Trần Phú, Hải Châu, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：6 AM–7 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>An Bang Beach</b> <span class="badge v-meh">景點</span>
+<div class="small">An Bang Beach｜W87R+C7R, Đ. Hai Bà Trưng, Hội An Tây, Đà Nẵng, Vietnam</div>
+<div class="small">Google Maps 時間：Open 24 hours（7 日）　結業標記：無</div>
+</div><div class="warn">
+<b>Heart Spa</b> <span class="badge v-meh">按摩</span>
+<div class="small">Heart Spa｜46 Lâm Hoành, Sơn Trà, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：Open · Closes 2 AM　結業標記：無</div>
+<div class="small" style="color:#ffb3b3;margin-top:4px">⚠️ 已改正：地址改 46 Lâm Hoành, Sơn Trà（原本座標錯）</div></div><div class="card">
+<b>Nguon Spa（81 Hoàng Kế Viêm）</b> <span class="badge v-meh">按摩</span>
+<div class="small">Nguon Spa Da Nang - Nguồn Hoàng Kế Viêm｜26XW+XQ4, 81 Hoàng Kế Viêm, Ngũ Hành Sơn, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：Open · Closes 12 AM　結業標記：無</div>
+</div><div class="card">
+<b>GO! Da Nang 超市</b> <span class="badge v-meh">購物</span>
+<div class="small">GO! Đà Nẵng｜255 Hùng Vương, Thanh Khê, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：8 AM–10 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>An Thới</b> <span class="badge v-meh">食</span>
+<div class="small">Ăn Thôi｜114 Bạch Đằng, Hải Châu, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：10:30 AM–9:30 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Pizza 4P&#x27;s</b> <span class="badge v-meh">食</span>
+<div class="small">Pizza 4P&#x27;s Indochina Da Nang｜74 Bạch Đằng, Street, Hải Châu, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：Open · Closes 10 PM　結業標記：無</div>
+</div><div class="card">
+<b>Tân Coffee（248 Hồ Nghinh）</b> <span class="badge v-meh">咖啡</span>
+<div class="small">Tân Coffee｜Nguyễn Thiện Thuật/10 Bình Hiên, Hải Châu, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：7 AM–10:30 PM（7 日）　結業標記：無</div>
+</div><div class="warn">
+<b>Nhà hàng Mr.Anh</b> <span class="badge v-meh">食</span>
+<div class="small">Nhà hàng Mr.Anh｜340 Ông Ích Khiêm, Thanh Khê, Đà Nẵng 590000, Vietnam</div>
+<div class="small">Google Maps 時間：10:30 AM–8 PM（7 日）　結業標記：無</div>
+<div class="small" style="color:#ffb3b3;margin-top:4px">⚠️ 已改正：營業時間改 10:30–20:00（原本寫 22:00），晚餐提前到 18:50</div></div><div class="card">
+<b>Classic Coffee Class 咖啡工作坊</b> <span class="badge v-meh">體驗</span>
+<div class="small">Classic Coffee Class – Specialty Coffee Experience &amp; Workshop Da Nang｜436 Ng. Quyền, An Hải, Đà Nẵng 50000, Vietnam</div>
+<div class="small">Google Maps 時間：8 AM–6 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Uncle Huân Coffee（Cà Phê Cậu Huân）</b> <span class="badge v-meh">咖啡</span>
+<div class="small">Uncle huan coffee｜675 Đ. Hai Bà Trưng, Old Town, Hội An, Đà Nẵng, Vietnam</div>
+<div class="small">Google Maps 時間：Open · Closes 11 PM　結業標記：無</div>
+</div><div class="card">
+<b>Vincom Plaza Ngô Quyền</b> <span class="badge v-meh">購物</span>
+<div class="small">Vincom Plaza Da Nang｜910A Ngô Quyền, An Hải, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：9:30 AM–10 PM（2 日） · 10 AM–10 PM（5 日）　結業標記：無</div>
+</div><div class="card">
+<b>Cửa Ngõ Café</b> <span class="badge v-meh">咖啡</span>
+<div class="small">Cửa Ngõ Café｜65/115, Tô Hiến Thành, An Hải, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：6:30 AM–9:30 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Bún Bò Bà Rơi</b> <span class="badge v-meh">食</span>
+<div class="small">Bún Bò Bà Rơi｜5 Phan Thành Tài, Hòa Cường, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：6 AM–9 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Thìa Gỗ</b> <span class="badge v-meh">食</span>
+<div class="small">Thìa Gỗ Restaurant Da Nang｜53 Phan Thúc Duyện, Ngũ Hành Sơn, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：10 AM–10 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Roots Plant-Based Café</b> <span class="badge v-meh">食</span>
+<div class="small">Roots Plant-based Cafe - Da Nang｜266 Trần Bạch Đằng, Ngũ Hành Sơn, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：7:30 AM–10:30 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Cao Lầu Không Gian Xanh</b> <span class="badge v-meh">食</span>
+<div class="small">Cao lầu Không Gian Xanh｜687 Đ. Hai Bà Trưng, Old Town, Hội An, Đà Nẵng, Vietnam</div>
+<div class="small">Google Maps 時間：8 AM–8:30 PM（7 日）　結業標記：無</div>
+</div><div class="warn">
+<b>DENOVO SPA</b> <span class="badge v-meh">按摩</span>
+<div class="small">DENOVO SPA｜55 Hoàng Diệu, Hội An, Đà Nẵng, Vietnam</div>
+<div class="small">Google Maps 時間：9 AM–11 PM（7 日）　結業標記：無</div>
+<div class="small" style="color:#ffb3b3;margin-top:4px">⚠️ 已改正：營業時間改 09:00–23:00</div></div><div class="card">
+<b>Mót Hội An 蓮花茶</b> <span class="badge v-meh">食</span>
+<div class="small">Mót Hội An - Nước Thảo Mộc Sả Chanh｜150 Trần Phú, Old Town, Hội An, Đà Nẵng, Vietnam</div>
+<div class="small">Google Maps 時間：9 AM–10 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Moments Hoi An</b> <span class="badge v-meh">咖啡</span>
+<div class="small">Moments Hoi An｜47 Lê Lợi, Old Town, Hội An, Đà Nẵng 51000, Vietnam</div>
+<div class="small">Google Maps 時間：8 AM–10 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Maison Marou Café Hoi An</b> <span class="badge v-meh">購物</span>
+<div class="small">Maison Marou Café Hoi An｜42 Lê Lợi, Phường, Hội An, Đà Nẵng 560000, Vietnam</div>
+<div class="small">Google Maps 時間：8 AM–10 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Cơm Gà Hương（Sica 巷）</b> <span class="badge v-meh">食</span>
+<div class="small">Huong&#x27;s Chicken rice - Sica alleyway｜56/16 Lê Lợi, Old Town, Hội An, Đà Nẵng, Vietnam</div>
+<div class="small">Google Maps 時間：Open · Closes 10 PM　結業標記：無</div>
+</div><div class="warn">
+<b>Bếp Đỏ Hội An（已結業）</b> <span class="badge v-meh">避</span>
+<div class="small">Bếp Đỏ Hội An Restaurant &amp; Cafe｜120 Trần Phú, Old Town, Hội An, Đà Nẵng 51306, Vietnam</div>
+<div class="small">Google Maps 時間：—　結業標記：無</div>
+<div class="small" style="color:#ffb3b3;margin-top:4px">⚠️ 已改正：結業狀態改「未明」：12/5 已無結業標記但無營業時間</div></div><div class="card">
+<b>Le Sands Oceanfront Danang Hotel</b> <span class="badge v-meh">住宿</span>
+<div class="small">LE SANDS OCEANFRONT DANANG HOTEL｜28 Võ Nguyên Giáp, Sơn Trà, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：—　結業標記：無</div>
+</div><div class="card">
+<b>Five Senses Spa Hoi An</b> <span class="badge v-meh">按摩</span>
+<div class="small">Five Senses Spa Hoi An｜14 Đ. Phan Bội Châu, Hội An, Đà Nẵng 560000, Vietnam</div>
+<div class="small">Google Maps 時間：8 AM–11 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Golden Lotus Spa（63 Hà Bổng）</b> <span class="badge v-meh">按摩</span>
+<div class="small">Golden Lotus Oriental Organic Spa｜Tầng 4, 63 Hà Bổng, An Hải, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：Open · Closes 11 PM　結業標記：無</div>
+</div><div class="card">
+<b>Charm Spa Grand（36 Thái Phiên）</b> <span class="badge v-meh">按摩</span>
+<div class="small">Charm Spa Grand Da Nang｜36 Thái Phiên, Hải Châu, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：Open · Closes 11 PM　結業標記：無</div>
+</div><div class="card">
+<b>Hotel Royal Hoi An - The Legacy by the River</b> <span class="badge v-meh">住宿</span>
+<div class="small">Hotel Royal Hoi An. The Legacy By The River｜39 Đào Duy Từ, Street, Hội An, Đà Nẵng 560000, Vietnam</div>
+<div class="small">Google Maps 時間：—　結業標記：無</div>
+</div><div class="card">
+<b>Chùa Linh Ứng 靈應寺（山茶半島）</b> <span class="badge v-meh">景點</span>
+<div class="small">Chùa Linh Ứng – Ngũ Hành Sơn｜Hòn Thủy Sơn, Ngũ Hành Sơn, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：Closed · Opens 7 AM Sun　結業標記：無</div>
+</div><div class="card">
+<b>Sky36</b> <span class="badge v-meh">酒吧</span>
+<div class="small">Sky36｜34-36 Bạch Đằng, Hải Châu, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：6 PM–2 AM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Bảo tàng Điêu khắc Chăm 占婆博物館</b> <span class="badge v-meh">景點</span>
+<div class="small">Da Nang Museum of Cham Sculpture｜02 Đ. 2 Tháng 9, Phường, Hải Châu, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：7 AM–5 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Herbal Spa Hoi An</b> <span class="badge v-meh">按摩</span>
+<div class="small">Herbal Spa Hoi An｜48 Bà Triệu, Hội An, Đà Nẵng 560000, Vietnam</div>
+<div class="small">Google Maps 時間：Open · Closes 10 PM　結業標記：無</div>
+</div><div class="card">
+<b>Hoi An Memories Land（會安回憶秀）</b> <span class="badge v-meh">體驗</span>
+<div class="small">Hoi An Memories Land｜200 Nguyễn Tri Phương, Rẽ trái, Hội An, Đà Nẵng 560000, Vietnam</div>
+<div class="small">Google Maps 時間：Open · Closes 10 PM　結業標記：無</div>
+</div><div class="card">
+<b>Tra Que 蔬菜村</b> <span class="badge v-meh">體驗</span>
+<div class="small">Tra Que Vegetable Village Restaurant｜Hội An Tây, Đà Nẵng, Vietnam</div>
+<div class="small">Google Maps 時間：Closed · Opens 8 AM Sun　結業標記：無</div>
+</div><div class="card">
+<b>Phin Coffee Class（後備）</b> <span class="badge v-meh">體驗</span>
+<div class="small">PHIN Coffee Class Viet Nam｜25 Trần Khánh Dư, Ngũ Hành Sơn, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：Closed · Opens 7 AM Sun　結業標記：無</div>
+</div><div class="card">
+<b>Nén Danang</b> <span class="badge v-meh">食</span>
+<div class="small">Nén Danang｜16 đường Mỹ Đa Tây 2, Ngũ Hành Sơn, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：5:30–8:45 PM（4 日） · 10:30 AM–2 PM, 5:30–8:45 PM（3 日）　結業標記：無</div>
+</div><div class="card">
+<b>Le Comptoir</b> <span class="badge v-meh">食</span>
+<div class="small">Le Comptoir｜16 Chế Lan Viên, Ngũ Hành Sơn, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：5–9 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Kỷ Vật</b> <span class="badge v-meh">食</span>
+<div class="small">Ky Vat - Vietnamese Restaurant｜56a Lê Hồng Phong, Hải Châu, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：11 AM–10 PM（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Chợ Cồn 干市場</b> <span class="badge v-meh">避</span>
+<div class="small">Con Market｜90 Hùng Vương, Hải Châu, Đà Nẵng 550000, Vietnam</div>
+<div class="small">Google Maps 時間：Closes soon · 7 PM · Opens 7 AM Sun　結業標記：無</div>
+</div><div class="card">
+<b>Hoi An Night Market</b> <span class="badge v-meh">避</span>
+<div class="small">Hoi An Night Market｜3 Nguyễn Hoàng, An Hội, Hội An, Đà Nẵng, Vietnam</div>
+<div class="small">Google Maps 時間：9 am–10 pm（7 日）　結業標記：無</div>
+</div><div class="card">
+<b>Phan Châu Trinh 街（購物）</b> <span class="badge v-meh">避</span>
+<div class="small">Phan Châu Trinh｜Hoi An, Da Nang, Vietnam</div>
+<div class="small">Google Maps 時間：—　結業標記：無</div>
+</div>
+<div class="card small">方法：Google Maps 資料 2026/12/5；票價以官網同日為準：五行山 40k＋電梯 15k 單程／30k 來回＋Âm Phủ 20k；占婆博物館 60k；會安古鎮 80k／120k；會安回憶秀 ECO 600k／HIGH 750k／VIP 1.2M；Classic Coffee 450k／人；Five Senses 四手 90′ 1,395k／人；The Hangart 555k＋8% VAT；Onda 90′ 600k／750k；Golden Lotus 60′ 390k 起。</div><footer>資料核實：2026/12/3。票價、時間以官網同日公告為準，出發前 24 小時再核一次。</footer></div></body></html>

@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-HK"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0f1012">
-<title>景點圖鑑｜峴港會安</title><style>
+<title>全部景點｜峴港會安</title><style>
 :root{--bg:#0f1012;--card:#191b1f;--line:#2b2e34;--gold:#ffd166;--mint:#7ee0c0;--txt:#eceff3;--dim:#9aa3ad}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,'Helvetica Neue','Noto Sans TC',sans-serif;line-height:1.65}
@@ -42,75 +42,543 @@ ul{margin:6px 0 6px 18px;padding:0}li{margin:3px 0}
 .row:last-child{border:0}
 .small{font-size:12.5px;color:var(--dim)}
 footer{margin-top:34px;border-top:1px solid var(--line);padding-top:12px;font-size:11.5px;color:#6f7883}
+.pc{display:flex;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;margin:8px 0}
+.pcth{flex:0 0 92px}
+.pcth img{width:92px;height:92px;object-fit:cover;border-radius:9px;display:block;background:#222}
+.pci{flex:1;min-width:0}
+.pcn{font-weight:700;color:var(--txt);font-size:15px;display:block;line-height:1.3}
+.pcb{margin:3px 0 2px}
+.pcb .badge{font-size:10.5px;padding:1px 6px}
+.pco{font-size:12.5px;color:var(--dim);margin:2px 0 4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pcf{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:5px}
+.dist{font-size:12px;color:var(--mint)}
+.mm{background:#1d3a32;border:1px solid #2b6;color:#9fe6c4;border-radius:8px;padding:4px 9px;font-size:12px;white-space:nowrap;font-weight:700}
+.tabs{display:flex;gap:6px;margin:12px 0 6px}
+.tabs button{flex:1;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:8px;font-size:14px}
+.tabs button.on{background:var(--gold);color:#111;font-weight:700}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+.chips button{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:5px 11px;font-size:12.5px}
+.chips button.on{background:var(--mint);color:#0b1a16;font-weight:700}
+.chips button:disabled{opacity:.4}
+#geoBtn{width:100%;background:var(--mint);color:#0b1a16;font-weight:800;border:0;border-radius:10px;padding:11px;font-size:15px;margin-bottom:8px}
 </style></head>
-<body><div class="wrap"><div class="nav"><a href="index.html">懶人包</a><a href="guide.html">詳細攻略</a><a href="spots.html">景點圖鑑</a><a href="weather.html">好天/落雨版</a><a href="rank.html">取捨分級</a><a href="places.html">地圖</a></div><h1>景點圖鑑</h1><div class="sub">撳任何一格睇詳情、價錢、時間同伏位。分級：S 必去、A 值得、B 可去可不去、C 建議跳過。</div>
-<div class="grid" style="margin-top:14px"><a class="tile" href="spot/bep-cuon.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="Bếp Cuốn Đà Nẵng">
-<div class="t"><span class="badge v-must" style="font-size:10px;padding:1px 5px">必去</span>Bếp Cuốn Đà Nẵng</div>
-<div class="o">米芝蓮推介嘅越南家常菜，女朋友點名一定要食。</div></a><a class="tile" href="spot/linh-ung.html"><img src="img/linh-ung.jpg" loading="lazy" alt="Chùa Linh Ứng 靈應寺（山茶半島）">
-<div class="t"><span class="badge v-must" style="font-size:10px;padding:1px 5px">必去</span>Chùa Linh Ứng 靈應寺（山茶半島）</div>
-<div class="o">67 米高觀音像，一邊山一邊海，免費。</div></a><a class="tile" href="spot/classic-coffee.html"><img src="img/vietnam-coffee.jpg" loading="lazy" alt="Classic Coffee Class 咖啡工作坊">
-<div class="t"><span class="badge v-must" style="font-size:10px;padding:1px 5px">必去</span>Classic Coffee Class 咖啡工作坊</div>
-<div class="o">90 分鐘學 4 種越南咖啡，離酒店 800 米。</div></a><a class="tile" href="spot/hangart.html"><img src="img/my-khe.jpg" loading="lazy" alt="The Hangart（工作坊）">
-<div class="t"><span class="badge v-must" style="font-size:10px;padding:1px 5px">必去</span>The Hangart（工作坊）</div>
-<div class="o">海邊度假村內嘅手作＋按摩工作坊，walk-in。</div></a><a class="tile" href="spot/old-town.html"><img src="img/japanese-bridge.jpg" loading="lazy" alt="Hoi An Old Town 會安古城">
-<div class="t"><span class="badge v-must" style="font-size:10px;padding:1px 5px">必去</span>Hoi An Old Town 會安古城</div>
-<div class="o">燈籠古城，夜晚懷河放水燈。</div></a><a class="tile" href="spot/madam-khanh.html"><img src="img/banh-mi.jpg" loading="lazy" alt="Madam Khanh - The Banh Mi Queen">
-<div class="t"><span class="badge v-must" style="font-size:10px;padding:1px 5px">必去</span>Madam Khanh - The Banh Mi Queen</div>
-<div class="o">會安法包女王，早餐必食。</div></a><a class="tile" href="spot/uncle-huan.html"><img src="img/egg-coffee.jpg" loading="lazy" alt="Uncle Huân Coffee（Cà Phê Cậu Huân）">
-<div class="t"><span class="badge v-must" style="font-size:10px;padding:1px 5px">必去</span>Uncle Huân Coffee（Cà Phê Cậu Huân）</div>
-<div class="o">會安最出名嘅雞蛋咖啡，4.9 分。</div></a><a class="tile" href="spot/memories.html"><img src="img/hoi-an-night.jpg" loading="lazy" alt="Hoi An Memories Land（會安回憶秀）">
-<div class="t"><span class="badge v-must" style="font-size:10px;padding:1px 5px">必去</span>Hoi An Memories Land（會安回憶秀）</div>
-<div class="o">500 演員戶外實景秀，20:00 開場。</div></a><a class="tile" href="spot/marou.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="Maison Marou Café Hoi An">
-<div class="t"><span class="badge v-must" style="font-size:10px;padding:1px 5px">必去</span>Maison Marou Café Hoi An</div>
-<div class="o">越南精品朱古力，手信最穩陣。</div></a><a class="tile" href="spot/bun-bo.html"><img src="img/bun-bo.jpg" loading="lazy" alt="Bún Bò Bà Rơi">
-<div class="t"><span class="badge v-must" style="font-size:10px;padding:1px 5px">必去</span>Bún Bò Bà Rơi</div>
-<div class="o">米芝蓮 Bib Gourmand 牛肉麵，06:00 開到 21:00。</div></a><a class="tile" href="spot/banh-mi-ba-lan.html"><img src="img/banh-mi.jpg" loading="lazy" alt="Bánh mỳ Bà Lan">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">值得</span>Bánh mỳ Bà Lan</div>
-<div class="o">峴港法包名店，15:00 開爐。</div></a><a class="tile" href="spot/cua-ngo.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="Cửa Ngõ Café">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">值得</span>Cửa Ngõ Café</div>
-<div class="o">摩洛哥風小巷咖啡店，Bếp Cuốn 行 4 分鐘。</div></a><a class="tile" href="spot/tan-coffee.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="Tân Coffee（248 Hồ Nghinh）">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">值得</span>Tân Coffee（248 Hồ Nghinh）</div>
-<div class="o">順化過江龍，鹽咖啡係招牌。</div></a><a class="tile" href="spot/ala-cafe.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="Àla Cafe">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">值得</span>Àla Cafe</div>
-<div class="o">得獎咖啡店，ceremonial 抹茶出名。</div></a><a class="tile" href="spot/thia-go.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="Thìa Gỗ">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">值得</span>Thìa Gỗ</div>
-<div class="o">五行山附近嘅越菜，河粉、春卷、煎餅都有。</div></a><a class="tile" href="spot/marble-mountains.html"><img src="img/marble.jpg" loading="lazy" alt="Ngũ Hành Sơn 五行山">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">值得</span>Ngũ Hành Sơn 五行山</div>
-<div class="o">大理石山＋洞穴佛塔＋玻璃電梯，2 小時行完。</div></a><a class="tile" href="spot/mr-anh.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="Nhà hàng Mr.Anh">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">值得</span>Nhà hàng Mr.Anh</div>
-<div class="o">本地家庭客嘅越菜館，唔遊客。</div></a><a class="tile" href="spot/onda.html"><img src="img/my-khe.jpg" loading="lazy" alt="Onda Signature Massage">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">值得</span>Onda Signature Massage</div>
-<div class="o">漢市場附近嘅 90 分鐘雙人按摩。</div></a><a class="tile" href="spot/cham-museum.html"><img src="img/cham.jpg" loading="lazy" alt="Bảo tàng Điêu khắc Chăm 占婆博物館">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">值得</span>Bảo tàng Điêu khắc Chăm 占婆博物館</div>
-<div class="o">占婆王國石雕，室內有冷氣，1 小時行完。</div></a><a class="tile" href="spot/coconut-boat.html"><img src="img/coconut-boat.jpg" loading="lazy" alt="椰子船 Cẩm Thanh">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">值得</span>椰子船 Cẩm Thanh</div>
-<div class="o">坐圓形竹籃船穿椰林水道，45 分鐘。</div></a><a class="tile" href="spot/to-design.html"><img src="img/japanese-bridge.jpg" loading="lazy" alt="TO Design and Tailoring">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">值得</span>TO Design and Tailoring</div>
-<div class="o">會安訂製衫，1 至 2 日交貨。</div></a><a class="tile" href="spot/cao-lau.html"><img src="img/cao-lau.jpg" loading="lazy" alt="Cao Lầu Không Gian Xanh">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">值得</span>Cao Lầu Không Gian Xanh</div>
-<div class="o">會安名物高樓麵，老屋餐廳。</div></a><a class="tile" href="spot/denovo.html"><img src="img/my-khe.jpg" loading="lazy" alt="DENOVO SPA">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">值得</span>DENOVO SPA</div>
-<div class="o">會安古城東邊嘅按摩店，4.9 分。</div></a><a class="tile" href="spot/mot.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="Mót Hội An 蓮花茶">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">值得</span>Mót Hội An 蓮花茶</div>
-<div class="o">古城路邊蓮花茶，竹飲管＋新鮮花瓣。</div></a><a class="tile" href="spot/roastery.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="Hoi An Roastery">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">值得</span>Hoi An Roastery</div>
-<div class="o">古城自家烘焙咖啡，二樓望街。</div></a><a class="tile" href="spot/go-supermarket.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="GO! Da Nang 超市">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">值得</span>GO! Da Nang 超市</div>
-<div class="o">本地超市，掃咖啡、零食、手信。</div></a><a class="tile" href="spot/moments.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="Moments Hoi An">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">值得</span>Moments Hoi An</div>
-<div class="o">三角梅門面咖啡店，椰子咖啡出名。</div></a><a class="tile" href="spot/dragon-bridge.html"><img src="img/dragon.jpg" loading="lazy" alt="Cầu Rồng 龍橋">
-<div class="t"><span class="badge v-meh" style="font-size:10px;padding:1px 5px">可去可不去</span>Cầu Rồng 龍橋</div>
-<div class="o">會噴火嘅龍形大橋，週末 21:00 噴火。</div></a><a class="tile" href="spot/sky36.html"><img src="img/dragon.jpg" loading="lazy" alt="Sky36">
-<div class="t"><span class="badge v-meh" style="font-size:10px;padding:1px 5px">可去可不去</span>Sky36</div>
-<div class="o">峴港最高天台酒吧，36 樓。</div></a><a class="tile" href="spot/com-ga-huong.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="Cơm Gà Hương（Sica 巷）">
-<div class="t"><span class="badge v-meh" style="font-size:10px;padding:1px 5px">可去可不去</span>Cơm Gà Hương（Sica 巷）</div>
-<div class="o">Sica 巷薑黃雞飯，本地人排隊。</div></a><a class="tile" href="spot/pink-church.html"><img src="img/pink-church.jpg" loading="lazy" alt="Nhà thờ Đà Nẵng 粉紅教堂">
-<div class="t"><span class="badge v-meh" style="font-size:10px;padding:1px 5px">可去可不去</span>Nhà thờ Đà Nẵng 粉紅教堂</div>
-<div class="o">粉紅色天主教堂，打卡 20 分鐘。</div></a><a class="tile" href="spot/an-bang.html"><img src="img/my-khe.jpg" loading="lazy" alt="An Bang Beach">
-<div class="t"><span class="badge v-skip" style="font-size:10px;padding:1px 5px">建議跳過</span>An Bang Beach</div>
-<div class="o">會安海灘，12 月浪大唔游得水。</div></a><a class="tile" href="spot/ba-na-hills.html"><img src="img/japanese-bridge.jpg" loading="lazy" alt="Bà Nà Hills 巴拿山">
-<div class="t"><span class="badge v-skip" style="font-size:10px;padding:1px 5px">建議跳過</span>Bà Nà Hills 巴拿山</div>
-<div class="o">金色佛手橋＋法國村，但要成日時間。</div></a><a class="tile" href="spot/le-sands.html"><img src="img/my-khe.jpg" loading="lazy" alt="Le Sands Oceanfront Danang Hotel">
-<div class="t"><span class="badge v-yes" style="font-size:10px;padding:1px 5px">住</span>Le Sands Oceanfront Danang Hotel</div>
-<div class="o">美溪海灘第一排，出門口就係沙。</div></a></div>
-<div class="card" style="margin-top:18px"><b>點睇分級</b><br><span class="small">S＝女朋友點名或者全程最難取代；A＝質素高、順路就做；B＝有時間先去；C＝呢個季節或者時間成本唔抵，建議刪。</span></div><footer>資料核實：2026/12/3。票價、時間以官網同日公告為準，出發前 24 小時再核一次。</footer></div></body></html>
+<body><div class="wrap"><div class="nav"><a href="index.html">懶人包</a><a href="guide.html">詳細攻略</a><a href="spots.html">全部景點</a><a href="weather.html">好天/落雨版</a><a href="rank.html">取捨分級</a><a href="places.html">地圖</a></div><h1>全部景點</h1>
+<div class="sub">58 個地方，分峴港／會安，預設按我嘅推薦排（S 必去 → A 值得 → B 有時間 → C 唔建議）。撳卡有預覽同伏位，撳 📍 直接開 Google Maps。</div>
+<div class="card" id="geoCard">
+  <button id="geoBtn">📍 用我定位，計距離</button>
+  <div class="small" id="geoMsg">喺街唔知去邊：撳上面攞你位置，每張卡會出「距離 ＋ 車約幾分鐘」，再撳「近我」由近至遠排。位置只存喺你部機，唔會上傳。</div>
+  <div class="chips" id="sortChips" style="margin-top:10px">
+    <button data-sort="rank" class="on">推薦排序</button><button data-sort="near" disabled>近我（要定位）</button>
+  </div>
+</div>
+<div class="tabs" id="cityTabs">
+  <button data-city="all" class="on">全部</button><button data-city="dn">峴港</button><button data-city="ha">會安</button><button data-city="other">其他</button>
+</div>
+<div class="chips" id="catChips"><button data-cat="all" class="on">全部類型</button><button data-cat="景點">景點</button><button data-cat="食">食</button><button data-cat="咖啡">咖啡</button><button data-cat="體驗">體驗</button><button data-cat="按摩">按摩</button><button data-cat="購物">購物</button><button data-cat="酒吧">酒吧</button><button data-cat="避">避</button></div>
+<section id="sec-dn"><h2>峴港　<span class="small">37 個</span></h2>
+<div id="list-dn"><div class="pc" data-city="dn" data-cat="食" data-lat="16.057878" data-lng="108.245227" data-rank="0" data-star="3">
+<a class="pcth" href="spot/bep-cuon.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="Bếp Cuốn Đà Nẵng"></a>
+<div class="pci">
+<a class="pcn" href="spot/bep-cuon.html">Bếp Cuốn Đà Nẵng</a>
+<div class="pcb"><span class="badge v-must">S 必去</span><span class="badge v-meh">食 · D1</span></div>
+<div class="pco">米芝蓮推介嘅越南家常菜，女朋友點名一定要食。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.057878,108.245227" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="食" data-lat="16.059632" data-lng="108.2218" data-rank="1" data-star="3">
+<a class="pcth" href="spot/banh-mi-ba-lan.html"><img src="img/banh-mi.jpg" loading="lazy" alt="Bánh mỳ Bà Lan"></a>
+<div class="pci">
+<a class="pcn" href="spot/banh-mi-ba-lan.html">Bánh mỳ Bà Lan</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">食 · D1</span></div>
+<div class="pco">峴港法包名店，15:00 開爐。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.059632,108.2218" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="咖啡" data-lat="16.073674" data-lng="108.221715" data-rank="1" data-star="2">
+<a class="pcth" href="spot/ala-cafe.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="Àla Cafe"></a>
+<div class="pci">
+<a class="pcn" href="spot/ala-cafe.html">Àla Cafe</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">咖啡 · D1</span></div>
+<div class="pco">得獎咖啡店，ceremonial 抹茶出名。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.073674,108.221715" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="景點" data-lat="16.061168" data-lng="108.227898" data-rank="2" data-star="2">
+<a class="pcth" href="spot/dragon-bridge.html"><img src="img/dragon.jpg" loading="lazy" alt="Cầu Rồng 龍橋"></a>
+<div class="pci">
+<a class="pcn" href="spot/dragon-bridge.html">Cầu Rồng 龍橋</a>
+<div class="pcb"><span class="badge v-meh">B 可去可不去</span><span class="badge v-meh">景點 · D1</span></div>
+<div class="pco">會噴火嘅龍形大橋，週末 21:00 噴火。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.061168,108.227898" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="咖啡" data-lat="16.069025" data-lng="108.224971" data-rank="3" data-star="1">
+<a class="pcth" href="spot/cong-ca-phe.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="Cộng Cà Phê"></a>
+<div class="pci">
+<a class="pcn" href="spot/cong-ca-phe.html">Cộng Cà Phê</a>
+<div class="pcb"><span class="badge v-skip">C 建議跳過</span><span class="badge v-meh">咖啡 · D1</span></div>
+<div class="pco">越南連鎖，椰子咖啡 signature</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.069025,108.224971" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="景點" data-lat="16.003244" data-lng="108.26437" data-rank="1" data-star="3">
+<a class="pcth" href="spot/marble-mountains.html"><img src="img/marble.jpg" loading="lazy" alt="Ngũ Hành Sơn 五行山"></a>
+<div class="pci">
+<a class="pcn" href="spot/marble-mountains.html">Ngũ Hành Sơn 五行山</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">景點 · D2</span></div>
+<div class="pco">大理石山＋洞穴佛塔＋玻璃電梯，2 小時行完。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.003244,108.26437" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="食" data-lat="16.072381" data-lng="108.219128" data-rank="2" data-star="2">
+<a class="pcth" href="spot/mi-quang-1a.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="Mì Quảng 1A"></a>
+<div class="pci">
+<a class="pcn" href="spot/mi-quang-1a.html">Mì Quảng 1A</a>
+<div class="pcb"><span class="badge v-meh">B 可去可不去</span><span class="badge v-meh">食 · D2</span></div>
+<div class="pco">5 Hải Phòng</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.072381,108.219128" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="食" data-lat="16.066209" data-lng="108.223822" data-rank="2" data-star="2">
+<a class="pcth" href="spot/pho-bac-hai.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="Phở Bắc Hải"></a>
+<div class="pci">
+<a class="pcn" href="spot/pho-bac-hai.html">Phở Bắc Hải</a>
+<div class="pcb"><span class="badge v-meh">B 可去可不去</span><span class="badge v-meh">食 · D2</span></div>
+<div class="pco">185 Trần Phú</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.066209,108.223822" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="景點" data-lat="16.066683" data-lng="108.223058" data-rank="2" data-star="2">
+<a class="pcth" href="spot/pink-church.html"><img src="img/pink-church.jpg" loading="lazy" alt="Nhà thờ Đà Nẵng 粉紅教堂"></a>
+<div class="pci">
+<a class="pcn" href="spot/pink-church.html">Nhà thờ Đà Nẵng 粉紅教堂</a>
+<div class="pcb"><span class="badge v-meh">B 可去可不去</span><span class="badge v-meh">景點 · D5</span></div>
+<div class="pco">粉紅色天主教堂，打卡 20 分鐘。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.066683,108.223058" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="按摩" data-lat="16.07" data-lng="108.234625" data-rank="1" data-star="3">
+<a class="pcth" href="spot/trees-spa-da-nang.html"><img src="img/my-khe.jpg" loading="lazy" alt="Trees Spa Da Nang"></a>
+<div class="pci">
+<a class="pcn" href="spot/trees-spa-da-nang.html">Trees Spa Da Nang</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">按摩 · D2</span></div>
+<div class="pco">301 Đình Nghệ</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.07,108.234625" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="按摩" data-lat="16.0677" data-lng="108.2247" data-rank="1" data-star="2">
+<a class="pcth" href="spot/onda.html"><img src="img/my-khe.jpg" loading="lazy" alt="Onda Signature Massage"></a>
+<div class="pci">
+<a class="pcn" href="spot/onda.html">Onda Signature Massage</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">按摩 · D2</span></div>
+<div class="pco">漢市場附近嘅 90 分鐘雙人按摩。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.0677,108.2247" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="食" data-lat="16.063946" data-lng="108.241487" data-rank="2" data-star="2">
+<a class="pcth" href="spot/moc-quan-seafood.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="Mộc Quán Seafood"></a>
+<div class="pci">
+<a class="pcn" href="spot/moc-quan-seafood.html">Mộc Quán Seafood</a>
+<div class="pcb"><span class="badge v-meh">B 可去可不去</span><span class="badge v-meh">食 · D2</span></div>
+<div class="pco">26 Tô Hiến Thành</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.063946,108.241487" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="咖啡" data-lat="16.048078" data-lng="108.245976" data-rank="3" data-star="1">
+<a class="pcth" href="spot/xliii-specialty-coffee.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="XLIII Specialty Coffee"></a>
+<div class="pci">
+<a class="pcn" href="spot/xliii-specialty-coffee.html">XLIII Specialty Coffee</a>
+<div class="pcb"><span class="badge v-skip">C 建議跳過</span><span class="badge v-meh">咖啡 · D2</span></div>
+<div class="pco">422 Ngô Thì Sĩ</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.048078,108.245976" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="咖啡" data-lat="16.049375" data-lng="108.244" data-rank="2" data-star="2">
+<a class="pcth" href="spot/a-station-coffee.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="A Station Coffee"></a>
+<div class="pci">
+<a class="pcn" href="spot/a-station-coffee.html">A Station Coffee</a>
+<div class="pcb"><span class="badge v-meh">B 可去可不去</span><span class="badge v-meh">咖啡 · D2</span></div>
+<div class="pco">D15 An Thượng 34</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.049375,108.244" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="體驗" data-lat="15.9646538" data-lng="108.2871827" data-rank="0" data-star="3">
+<a class="pcth" href="spot/hangart.html"><img src="img/my-khe.jpg" loading="lazy" alt="The Hangart（工作坊）"></a>
+<div class="pci">
+<a class="pcn" href="spot/hangart.html">The Hangart（工作坊）</a>
+<div class="pcb"><span class="badge v-must">S 必去</span><span class="badge v-meh">體驗 · D3</span></div>
+<div class="pco">海邊度假村內嘅手作＋按摩工作坊，walk-in。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.9646538,108.2871827" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="購物" data-lat="16.068261" data-lng="108.224389" data-rank="3" data-star="1">
+<a class="pcth" href="spot/cho-han.html"><img src="img/japanese-bridge.jpg" loading="lazy" alt="Chợ Hàn 漢市場"></a>
+<div class="pci">
+<a class="pcn" href="spot/cho-han.html">Chợ Hàn 漢市場</a>
+<div class="pcb"><span class="badge v-skip">C 建議跳過</span><span class="badge v-meh">購物 · D2</span></div>
+<div class="pco">852jap：好逼好焗，但行 10 分鐘可以</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.068261,108.224389" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="按摩" data-lat="16.061387" data-lng="108.245385" data-rank="3" data-star="1">
+<a class="pcth" href="spot/heart-spa.html"><img src="img/my-khe.jpg" loading="lazy" alt="Heart Spa"></a>
+<div class="pci">
+<a class="pcn" href="spot/heart-spa.html">Heart Spa</a>
+<div class="pcb"><span class="badge v-skip">C 建議跳過</span><span class="badge v-meh">按摩 · 備用／順路</span></div>
+<div class="pco">（峴港）30 分鐘腳按約 HK$74 包飲品</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.061387,108.245385" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="按摩" data-lat="16.049064" data-lng="108.244096" data-rank="3" data-star="1">
+<a class="pcth" href="spot/nguon-spa.html"><img src="img/my-khe.jpg" loading="lazy" alt="Nguon Spa"></a>
+<div class="pci">
+<a class="pcn" href="spot/nguon-spa.html">Nguon Spa</a>
+<div class="pcb"><span class="badge v-skip">C 建議跳過</span><span class="badge v-meh">按摩 · 備用／順路</span></div>
+<div class="pco">60 分鐘全身約 HK$175</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.049064,108.244096" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="購物" data-lat="16.066738" data-lng="108.213469" data-rank="1" data-star="3">
+<a class="pcth" href="spot/go-supermarket.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="GO! Da Nang 超市"></a>
+<div class="pci">
+<a class="pcn" href="spot/go-supermarket.html">GO! Da Nang 超市</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">購物 · D5</span></div>
+<div class="pco">本地超市，掃咖啡、零食、手信。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.066738,108.213469" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="食" data-lat="16.06831" data-lng="108.224918" data-rank="2" data-star="2">
+<a class="pcth" href="spot/an-thoi.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="An Thới"></a>
+<div class="pci">
+<a class="pcn" href="spot/an-thoi.html">An Thới</a>
+<div class="pcb"><span class="badge v-meh">B 可去可不去</span><span class="badge v-meh">食 · 備用／順路</span></div>
+<div class="pco">114 Bạch Đằng</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.06831,108.224918" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="食" data-lat="16.06985" data-lng="108.224885" data-rank="3" data-star="1">
+<a class="pcth" href="spot/pizza-4p-s.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="Pizza 4P&#x27;s"></a>
+<div class="pci">
+<a class="pcn" href="spot/pizza-4p-s.html">Pizza 4P&#x27;s</a>
+<div class="pcb"><span class="badge v-skip">C 建議跳過</span><span class="badge v-meh">食 · D5</span></div>
+<div class="pco">打卡 pizza，多人排隊</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.06985,108.224885" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="咖啡" data-lat="16.065935" data-lng="108.243072" data-rank="1" data-star="2">
+<a class="pcth" href="spot/tan-coffee.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="Tân Coffee（248 Hồ Nghinh）"></a>
+<div class="pci">
+<a class="pcn" href="spot/tan-coffee.html">Tân Coffee（248 Hồ Nghinh）</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">咖啡 · D1</span></div>
+<div class="pco">順化過江龍，鹽咖啡係招牌。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.065935,108.243072" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="食" data-lat="16.067769" data-lng="108.213784" data-rank="1" data-star="3">
+<a class="pcth" href="spot/mr-anh.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="Nhà hàng Mr.Anh"></a>
+<div class="pci">
+<a class="pcn" href="spot/mr-anh.html">Nhà hàng Mr.Anh</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">食 · D2</span></div>
+<div class="pco">本地家庭客嘅越菜館，唔遊客。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.067769,108.213784" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="體驗" data-lat="16.0866035" data-lng="108.2401726" data-rank="0" data-star="3">
+<a class="pcth" href="spot/classic-coffee.html"><img src="img/vietnam-coffee.jpg" loading="lazy" alt="Classic Coffee Class 咖啡工作坊"></a>
+<div class="pci">
+<a class="pcn" href="spot/classic-coffee.html">Classic Coffee Class 咖啡工作坊</a>
+<div class="pcb"><span class="badge v-must">S 必去</span><span class="badge v-meh">體驗 · D2</span></div>
+<div class="pco">90 分鐘學 4 種越南咖啡，離酒店 800 米。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.0866035,108.2401726" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="購物" data-lat="16.07136" data-lng="108.230259" data-rank="2" data-star="2">
+<a class="pcth" href="spot/vincom-plaza-ngo-quyen.html"><img src="img/japanese-bridge.jpg" loading="lazy" alt="Vincom Plaza Ngô Quyền"></a>
+<div class="pci">
+<a class="pcn" href="spot/vincom-plaza-ngo-quyen.html">Vincom Plaza Ngô Quyền</a>
+<div class="pcb"><span class="badge v-meh">B 可去可不去</span><span class="badge v-meh">購物 · 備用／順路</span></div>
+<div class="pco">910A Ngô Quyền, An Hải</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.07136,108.230259" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="咖啡" data-lat="16.05956" data-lng="108.24456" data-rank="1" data-star="2">
+<a class="pcth" href="spot/cua-ngo.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="Cửa Ngõ Café"></a>
+<div class="pci">
+<a class="pcn" href="spot/cua-ngo.html">Cửa Ngõ Café</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">咖啡 · D1</span></div>
+<div class="pco">摩洛哥風小巷咖啡店，Bếp Cuốn 行 4 分鐘。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.05956,108.24456" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="食" data-lat="16.05369" data-lng="108.22144" data-rank="0" data-star="3">
+<a class="pcth" href="spot/bun-bo.html"><img src="img/bun-bo.jpg" loading="lazy" alt="Bún Bò Bà Rơi"></a>
+<div class="pci">
+<a class="pcn" href="spot/bun-bo.html">Bún Bò Bà Rơi</a>
+<div class="pcb"><span class="badge v-must">S 必去</span><span class="badge v-meh">食 · D5</span></div>
+<div class="pco">米芝蓮 Bib Gourmand 牛肉麵，06:00 開到 21:00。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.05369,108.22144" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="食" data-lat="16.05294" data-lng="108.24156" data-rank="1" data-star="3">
+<a class="pcth" href="spot/thia-go.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="Thìa Gỗ"></a>
+<div class="pci">
+<a class="pcn" href="spot/thia-go.html">Thìa Gỗ</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">食 · D2</span></div>
+<div class="pco">五行山附近嘅越菜，河粉、春卷、煎餅都有。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.05294,108.24156" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="食" data-lat="16.04869" data-lng="108.24781" data-rank="2" data-star="2">
+<a class="pcth" href="spot/roots-plant-based-cafe.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="Roots Plant-Based Café"></a>
+<div class="pci">
+<a class="pcn" href="spot/roots-plant-based-cafe.html">Roots Plant-Based Café</a>
+<div class="pcb"><span class="badge v-meh">B 可去可不去</span><span class="badge v-meh">食 · 備用／順路</span></div>
+<div class="pco">266 Trần Bạch Đằng, Ngũ Hành Sơn</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.04869,108.24781" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="景點" data-lat="16.099668" data-lng="108.276953" data-rank="0" data-star="3">
+<a class="pcth" href="spot/linh-ung.html"><img src="img/linh-ung.jpg" loading="lazy" alt="Chùa Linh Ứng 靈應寺（山茶半島）"></a>
+<div class="pci">
+<a class="pcn" href="spot/linh-ung.html">Chùa Linh Ứng 靈應寺（山茶半島）</a>
+<div class="pcb"><span class="badge v-must">S 必去</span><span class="badge v-meh">景點 · D1</span></div>
+<div class="pco">67 米高觀音像，一邊山一邊海，免費。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.099668,108.276953" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="酒吧" data-lat="16.077186" data-lng="108.223835" data-rank="2" data-star="2">
+<a class="pcth" href="spot/sky36.html"><img src="img/dragon.jpg" loading="lazy" alt="Sky36"></a>
+<div class="pci">
+<a class="pcn" href="spot/sky36.html">Sky36</a>
+<div class="pcb"><span class="badge v-meh">B 可去可不去</span><span class="badge v-meh">酒吧 · D2</span></div>
+<div class="pco">峴港最高天台酒吧，36 樓。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.077186,108.223835" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="景點" data-lat="16.060121" data-lng="108.223084" data-rank="1" data-star="3">
+<a class="pcth" href="spot/cham-museum.html"><img src="img/cham.jpg" loading="lazy" alt="Bảo tàng Điêu khắc Chăm 占婆博物館"></a>
+<div class="pci">
+<a class="pcn" href="spot/cham-museum.html">Bảo tàng Điêu khắc Chăm 占婆博物館</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">景點 · D3</span></div>
+<div class="pco">占婆王國石雕，室內有冷氣，1 小時行完。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.060121,108.223084" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="體驗" data-lat="16.053625" data-lng="108.241007" data-rank="2" data-star="2">
+<a class="pcth" href="spot/phin-coffee-class.html"><img src="img/" loading="lazy" alt="Phin Coffee Class（後備）"></a>
+<div class="pci">
+<a class="pcn" href="spot/phin-coffee-class.html">Phin Coffee Class（後備）</a>
+<div class="pcb"><span class="badge v-meh">B 可去可不去</span><span class="badge v-meh">體驗 · 備用／順路</span></div>
+<div class="pco">25 Trần Khánh Dư, Bắc Mỹ Phú</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.053625,108.241007" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="食" data-lat="16.0345" data-lng="108.2395" data-rank="2" data-star="2">
+<a class="pcth" href="spot/nen-danang.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="Nén Danang"></a>
+<div class="pci">
+<a class="pcn" href="spot/nen-danang.html">Nén Danang</a>
+<div class="pcb"><span class="badge v-meh">B 可去可不去</span><span class="badge v-meh">食 · 備用／順路</span></div>
+<div class="pco">16 Mỹ Đa Tây 2</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.0345,108.2395" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="食" data-lat="16.042677" data-lng="108.245455" data-rank="2" data-star="2">
+<a class="pcth" href="spot/le-comptoir.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="Le Comptoir"></a>
+<div class="pci">
+<a class="pcn" href="spot/le-comptoir.html">Le Comptoir</a>
+<div class="pcb"><span class="badge v-meh">B 可去可不去</span><span class="badge v-meh">食 · 備用／順路</span></div>
+<div class="pco">16 Chế Lan Viên</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.042677,108.245455" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="食" data-lat="16.064172" data-lng="108.220542" data-rank="3" data-star="1">
+<a class="pcth" href="spot/ky-vat.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="Kỷ Vật"></a>
+<div class="pci">
+<a class="pcn" href="spot/ky-vat.html">Kỷ Vật</a>
+<div class="pcb"><span class="badge v-skip">C 建議跳過</span><span class="badge v-meh">食 · 備用／順路</span></div>
+<div class="pco">56a Lê Hồng Phong</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.064172,108.220542" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="dn" data-cat="避" data-lat="16.06817" data-lng="108.214534" data-rank="3" data-star="0">
+<a class="pcth" href="spot/cho-con.html"><img src="img/japanese-bridge.jpg" loading="lazy" alt="Chợ Cồn 干市場"></a>
+<div class="pci">
+<a class="pcn" href="spot/cho-con.html">Chợ Cồn 干市場</a>
+<div class="pcb"><span class="badge v-skip">C 建議跳過</span><span class="badge v-meh">避 · 備用／順路</span></div>
+<div class="pco">852jap 實測：好污糟</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=16.06817,108.214534" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div></div></section><section id="sec-ha"><h2>會安　<span class="small">20 個</span></h2>
+<div id="list-ha"><div class="pc" data-city="ha" data-cat="食" data-lat="15.875966" data-lng="108.326061" data-rank="2" data-star="2">
+<a class="pcth" href="spot/morning-glory-signature.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="Morning Glory Signature"></a>
+<div class="pci">
+<a class="pcn" href="spot/morning-glory-signature.html">Morning Glory Signature</a>
+<div class="pcb"><span class="badge v-meh">B 可去可不去</span><span class="badge v-meh">食 · D3</span></div>
+<div class="pco">41 Nguyễn Phúc Chu</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.875966,108.326061" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="購物" data-lat="15.87825" data-lng="108.329625" data-rank="1" data-star="2">
+<a class="pcth" href="spot/to-design.html"><img src="img/japanese-bridge.jpg" loading="lazy" alt="TO Design and Tailoring"></a>
+<div class="pci">
+<a class="pcn" href="spot/to-design.html">TO Design and Tailoring</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">購物 · D3</span></div>
+<div class="pco">會安訂製衫，1 至 2 日交貨。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.87825,108.329625" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="體驗" data-lat="15.876106" data-lng="108.376803" data-rank="1" data-star="3">
+<a class="pcth" href="spot/coconut-boat.html"><img src="img/coconut-boat.jpg" loading="lazy" alt="椰子船 Cẩm Thanh"></a>
+<div class="pci">
+<a class="pcn" href="spot/coconut-boat.html">椰子船 Cẩm Thanh</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">體驗 · D3</span></div>
+<div class="pco">坐圓形竹籃船穿椰林水道，45 分鐘。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.876106,108.376803" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="景點" data-lat="15.877129" data-lng="108.328663" data-rank="0" data-star="3">
+<a class="pcth" href="spot/old-town.html"><img src="img/japanese-bridge.jpg" loading="lazy" alt="Hoi An Old Town 會安古城"></a>
+<div class="pci">
+<a class="pcn" href="spot/old-town.html">Hoi An Old Town 會安古城</a>
+<div class="pcb"><span class="badge v-must">S 必去</span><span class="badge v-meh">景點 · D3</span></div>
+<div class="pco">燈籠古城，夜晚懷河放水燈。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.877129,108.328663" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="食" data-lat="15.880633" data-lng="108.327913" data-rank="0" data-star="3">
+<a class="pcth" href="spot/madam-khanh.html"><img src="img/banh-mi.jpg" loading="lazy" alt="Madam Khanh - The Banh Mi Queen"></a>
+<div class="pci">
+<a class="pcn" href="spot/madam-khanh.html">Madam Khanh - The Banh Mi Queen</a>
+<div class="pcb"><span class="badge v-must">S 必去</span><span class="badge v-meh">食 · D4</span></div>
+<div class="pco">會安法包女王，早餐必食。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.880633,108.327913" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="咖啡" data-lat="15.877059" data-lng="108.327078" data-rank="1" data-star="2">
+<a class="pcth" href="spot/roastery.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="Hoi An Roastery"></a>
+<div class="pci">
+<a class="pcn" href="spot/roastery.html">Hoi An Roastery</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">咖啡 · D4</span></div>
+<div class="pco">古城自家烘焙咖啡，二樓望街。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.877059,108.327078" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="景點" data-lat="15.913607" data-lng="108.340649" data-rank="3" data-star="1">
+<a class="pcth" href="spot/an-bang.html"><img src="img/my-khe.jpg" loading="lazy" alt="An Bang Beach"></a>
+<div class="pci">
+<a class="pcn" href="spot/an-bang.html">An Bang Beach</a>
+<div class="pcb"><span class="badge v-skip">C 建議跳過</span><span class="badge v-meh">景點 · D4</span></div>
+<div class="pco">會安海灘，12 月浪大唔游得水。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.913607,108.340649" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="咖啡" data-lat="15.878013" data-lng="108.326786" data-rank="0" data-star="3">
+<a class="pcth" href="spot/uncle-huan.html"><img src="img/egg-coffee.jpg" loading="lazy" alt="Uncle Huân Coffee（Cà Phê Cậu Huân）"></a>
+<div class="pci">
+<a class="pcn" href="spot/uncle-huan.html">Uncle Huân Coffee（Cà Phê Cậu Huân）</a>
+<div class="pcb"><span class="badge v-must">S 必去</span><span class="badge v-meh">咖啡 · D4</span></div>
+<div class="pco">會安最出名嘅雞蛋咖啡，4.9 分。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.878013,108.326786" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="食" data-lat="15.87731" data-lng="108.32681" data-rank="1" data-star="3">
+<a class="pcth" href="spot/cao-lau.html"><img src="img/cao-lau.jpg" loading="lazy" alt="Cao Lầu Không Gian Xanh"></a>
+<div class="pci">
+<a class="pcn" href="spot/cao-lau.html">Cao Lầu Không Gian Xanh</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">食 · D4</span></div>
+<div class="pco">會安名物高樓麵，老屋餐廳。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.87731,108.32681" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="按摩" data-lat="15.87631" data-lng="108.33319" data-rank="1" data-star="3">
+<a class="pcth" href="spot/denovo.html"><img src="img/my-khe.jpg" loading="lazy" alt="DENOVO SPA"></a>
+<div class="pci">
+<a class="pcn" href="spot/denovo.html">DENOVO SPA</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">按摩 · D4</span></div>
+<div class="pco">會安古城東邊嘅按摩店，4.9 分。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.87631,108.33319" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="食" data-lat="15.8771565" data-lng="108.3272915" data-rank="1" data-star="2">
+<a class="pcth" href="spot/mot.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="Mót Hội An 蓮花茶"></a>
+<div class="pci">
+<a class="pcn" href="spot/mot.html">Mót Hội An 蓮花茶</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">食 · D4</span></div>
+<div class="pco">古城路邊蓮花茶，竹飲管＋新鮮花瓣。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.8771565,108.3272915" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="咖啡" data-lat="15.877027" data-lng="108.3286748" data-rank="1" data-star="2">
+<a class="pcth" href="spot/moments.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="Moments Hoi An"></a>
+<div class="pci">
+<a class="pcn" href="spot/moments.html">Moments Hoi An</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">咖啡 · D5</span></div>
+<div class="pco">三角梅門面咖啡店，椰子咖啡出名。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.877027,108.3286748" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="購物" data-lat="15.8781247" data-lng="108.3284383" data-rank="0" data-star="3">
+<a class="pcth" href="spot/marou.html"><img src="img/iced-coffee.jpg" loading="lazy" alt="Maison Marou Café Hoi An"></a>
+<div class="pci">
+<a class="pcn" href="spot/marou.html">Maison Marou Café Hoi An</a>
+<div class="pcb"><span class="badge v-must">S 必去</span><span class="badge v-meh">購物 · D5</span></div>
+<div class="pco">越南精品朱古力，手信最穩陣。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.8781247,108.3284383" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="食" data-lat="15.8778279" data-lng="108.3280336" data-rank="2" data-star="2">
+<a class="pcth" href="spot/com-ga-huong.html"><img src="img/banh-xeo.jpg" loading="lazy" alt="Cơm Gà Hương（Sica 巷）"></a>
+<div class="pci">
+<a class="pcn" href="spot/com-ga-huong.html">Cơm Gà Hương（Sica 巷）</a>
+<div class="pcb"><span class="badge v-meh">B 可去可不去</span><span class="badge v-meh">食 · D5</span></div>
+<div class="pco">Sica 巷薑黃雞飯，本地人排隊。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.8778279,108.3280336" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="避" data-lat="15.8771968" data-lng="108.3283084" data-rank="3" data-star="0">
+<a class="pcth" href="spot/bep-o-hoi-an.html"><img src="img/japanese-bridge.jpg" loading="lazy" alt="Bếp Đỏ Hội An（已結業）"></a>
+<div class="pci">
+<a class="pcn" href="spot/bep-o-hoi-an.html">Bếp Đỏ Hội An（已結業）</a>
+<div class="pcb"><span class="badge v-skip">C 建議跳過</span><span class="badge v-meh">避 · 備用／順路</span></div>
+<div class="pco">120 Trần Phú</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.8771968,108.3283084" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="按摩" data-lat="15.881822" data-lng="108.324658" data-rank="2" data-star="2">
+<a class="pcth" href="spot/herbal-spa-hoi-an.html"><img src="img/my-khe.jpg" loading="lazy" alt="Herbal Spa Hoi An"></a>
+<div class="pci">
+<a class="pcn" href="spot/herbal-spa-hoi-an.html">Herbal Spa Hoi An</a>
+<div class="pcb"><span class="badge v-meh">B 可去可不去</span><span class="badge v-meh">按摩 · D4</span></div>
+<div class="pco">48 Bà Triệu（古城北邊，行 10 分鐘）</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.881822,108.324658" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="體驗" data-lat="15.875062" data-lng="108.339981" data-rank="0" data-star="3">
+<a class="pcth" href="spot/memories.html"><img src="img/hoi-an-night.jpg" loading="lazy" alt="Hoi An Memories Land（會安回憶秀）"></a>
+<div class="pci">
+<a class="pcn" href="spot/memories.html">Hoi An Memories Land（會安回憶秀）</a>
+<div class="pcb"><span class="badge v-must">S 必去</span><span class="badge v-meh">體驗 · D4</span></div>
+<div class="pco">500 演員戶外實景秀，20:00 開場。</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.875062,108.339981" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="體驗" data-lat="15.902179" data-lng="108.337735" data-rank="3" data-star="1">
+<a class="pcth" href="spot/tra-que.html"><img src="img/" loading="lazy" alt="Tra Que 蔬菜村"></a>
+<div class="pci">
+<a class="pcn" href="spot/tra-que.html">Tra Que 蔬菜村</a>
+<div class="pcb"><span class="badge v-skip">C 建議跳過</span><span class="badge v-meh">體驗 · D4</span></div>
+<div class="pco">由酒店踩單車 15 分鐘（酒店有免費單車）</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.902179,108.337735" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="避" data-lat="15.875" data-lng="108.332" data-rank="3" data-star="0">
+<a class="pcth" href="spot/hoi-an-night-market.html"><img src="img/japanese-bridge.jpg" loading="lazy" alt="Hoi An Night Market"></a>
+<div class="pci">
+<a class="pcn" href="spot/hoi-an-night-market.html">Hoi An Night Market</a>
+<div class="pcb"><span class="badge v-skip">C 建議跳過</span><span class="badge v-meh">避 · 備用／順路</span></div>
+<div class="pco">852jap：同旺角女人街冇分別，可以 skip</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.875,108.332" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div><div class="pc" data-city="ha" data-cat="避" data-lat="15.8784" data-lng="108.3273" data-rank="3" data-star="0">
+<a class="pcth" href="spot/phan-chau-trinh.html"><img src="img/japanese-bridge.jpg" loading="lazy" alt="Phan Châu Trinh 街（購物）"></a>
+<div class="pci">
+<a class="pcn" href="spot/phan-chau-trinh.html">Phan Châu Trinh 街（購物）</a>
+<div class="pcb"><span class="badge v-skip">C 建議跳過</span><span class="badge v-meh">避 · 備用／順路</span></div>
+<div class="pco">全部都係淘寶貨、牌都未拆</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.8784,108.3273" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div></div></section><section id="sec-other"><h2>其他　<span class="small">1 個</span></h2>
+<div id="list-other"><div class="pc" data-city="other" data-cat="景點" data-lat="15.768782" data-lng="108.119315" data-rank="1" data-star="3">
+<a class="pcth" href="spot/my-son-sanctuary.html"><img src="img/marble.jpg" loading="lazy" alt="Mỹ Sơn Sanctuary 美山聖地"></a>
+<div class="pci">
+<a class="pcn" href="spot/my-son-sanctuary.html">Mỹ Sơn Sanctuary 美山聖地</a>
+<div class="pcb"><span class="badge v-yes">A 值得</span><span class="badge v-meh">景點 · D3</span></div>
+<div class="pco">占婆遺址，6:00-17:00，國際遊客門票 150k VND</div>
+<div class="pcf"><span class="dist">用定位計距離</span><a class="mm" href="https://www.google.com/maps/search/?api=1&query=15.768782,108.119315" target="_blank" rel="noopener">📍 Maps</a></div>
+</div></div></div></section>
+<div class="card" style="margin-top:18px"><b>分級點睇</b><br><span class="small">S＝女朋友點名或者全程最難取代；A＝質素高、順路就做；B＝有時間先去；C＝呢個季節或者時間成本唔抵，建議刪。住宿同純粹路過嘅地方唔會出現喺呢頁。</span></div>
+<script>
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('.pc'));
+  var KEY='danang_geo';
+  var nearBtn=document.querySelector('[data-sort="near"]');
+  var btn=document.getElementById('geoBtn'), msg=document.getElementById('geoMsg');
+  function hav(la1,lo1,la2,lo2){
+    var R=6371,dLa=(la2-la1)*Math.PI/180,dLo=(lo2-lo1)*Math.PI/180;
+    var a=Math.sin(dLa/2)*Math.sin(dLa/2)+Math.cos(la1*Math.PI/180)*Math.cos(la2*Math.PI/180)*Math.sin(dLo/2)*Math.sin(dLo/2);
+    return 2*R*Math.asin(Math.min(1,Math.sqrt(a)));
+  }
+  function fmt(km){ if(km<1) return Math.round(km*1000)+' m'; return km.toFixed(km<10?1:0)+' km'; }
+  function apply(la,lo){
+    cards.forEach(function(c){
+      var km=hav(la,lo,parseFloat(c.dataset.lat),parseFloat(c.dataset.lng));
+      c.dataset.km=km;
+      var el=c.querySelector('.dist');
+      var mins=Math.max(2,Math.round(km/0.33+1));
+      el.textContent='距離 '+fmt(km)+' · 車約 '+mins+' 分';
+      el.classList.add('on');
+    });
+    if(nearBtn) nearBtn.disabled=false;
+  }
+  function byNear(){
+    ['dn','ha','other'].forEach(function(g){
+      var box=document.getElementById('list-'+g); if(!box) return;
+      [].slice.call(box.querySelectorAll('.pc')).sort(function(a,b){
+        return (parseFloat(a.dataset.km)||1e9)-(parseFloat(b.dataset.km)||1e9);
+      }).forEach(function(c){ box.appendChild(c); });
+    });
+  }
+  function byRank(){
+    ['dn','ha','other'].forEach(function(g){
+      var box=document.getElementById('list-'+g); if(!box) return;
+      [].slice.call(box.querySelectorAll('.pc')).sort(function(a,b){
+        var r=(parseFloat(a.dataset.rank)-parseFloat(b.dataset.rank));
+        if(r) return r;
+        return (parseFloat(b.dataset.star)||0)-(parseFloat(a.dataset.star)||0);
+      }).forEach(function(c){ box.appendChild(c); });
+    });
+  }
+  function getPos(quiet){
+    if(!navigator.geolocation){ msg.textContent='呢個瀏覽器唔支援定位。'; return; }
+    msg.textContent='攞緊你嘅位置…';
+    navigator.geolocation.getCurrentPosition(function(pos){
+      var la=pos.coords.latitude, lo=pos.coords.longitude;
+      try{ localStorage.setItem(KEY, JSON.stringify([la,lo])); }catch(e){}
+      apply(la,lo);
+      msg.innerHTML='已定位（誤差 ±'+Math.round(pos.coords.accuracy)+' 米）。每張卡有距離同車程，撳「近我」由近至遠排。';
+    },function(err){
+      msg.textContent = err.code===1 ? '攞唔到定位：要喺瀏覽器設定允許位置權限（iOS：設定 → Safari → 位置）。'
+                                    : '攞唔到定位，行出室外再試。';
+    },{enableHighAccuracy:true,timeout:9000,maximumAge:60000});
+  }
+  if(btn) btn.addEventListener('click', function(){ getPos(false); });
+  var saved=null;
+  try{ saved=JSON.parse(localStorage.getItem(KEY)||'null'); }catch(e){}
+  if(saved&&saved.length===2){
+    apply(saved[0],saved[1]);
+    msg.textContent='用返上次儲存嘅位置（可能唔準）。撳「重新定位」更新。';
+  }
+  var city='all', cat='all';
+  function refresh(){
+    cards.forEach(function(c){
+      var ok=(city==='all'||c.dataset.city===city)&&(cat==='all'||c.dataset.cat===cat);
+      c.style.display=ok?'':'none';
+    });
+    ['dn','ha','other'].forEach(function(g){
+      var sec=document.getElementById('sec-'+g); if(!sec) return;
+      var any=[].slice.call(sec.querySelectorAll('.pc')).some(function(c){ return c.style.display!=='none'; });
+      sec.style.display=any?'':'none';
+    });
+  }
+  document.querySelectorAll('#cityTabs button').forEach(function(b){
+    b.addEventListener('click', function(){
+      city=b.dataset.city;
+      document.querySelectorAll('#cityTabs button').forEach(function(x){ x.classList.toggle('on', x===b); });
+      refresh();
+    });
+  });
+  document.querySelectorAll('#catChips button').forEach(function(b){
+    b.addEventListener('click', function(){
+      cat=b.dataset.cat;
+      document.querySelectorAll('#catChips button').forEach(function(x){ x.classList.toggle('on', x===b); });
+      refresh();
+    });
+  });
+  document.querySelectorAll('#sortChips button').forEach(function(b){
+    b.addEventListener('click', function(){
+      if(b.disabled) return;
+      document.querySelectorAll('#sortChips button').forEach(function(x){ x.classList.toggle('on', x===b); });
+      if(b.dataset.sort==='near'){ byNear(); } else { byRank(); }
+    });
+  });
+})();
+</script><footer>資料核實：2026/12/3。票價、時間以官網同日公告為準，出發前 24 小時再核一次。</footer></div></body></html>

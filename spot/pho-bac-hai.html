@@ -1,0 +1,74 @@
+<!doctype html><html lang="zh-HK"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f1012">
+<title>Phở Bắc Hải｜峴港會安</title><style>
+:root{--bg:#0f1012;--card:#191b1f;--line:#2b2e34;--gold:#ffd166;--mint:#7ee0c0;--txt:#eceff3;--dim:#9aa3ad}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,'Helvetica Neue','Noto Sans TC',sans-serif;line-height:1.65}
+a{color:var(--gold);text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:14px 16px 60px}
+.nav{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 14px;font-size:13px}
+.nav a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 11px;color:var(--gold)}
+.nav a.on{background:var(--gold);color:#111;font-weight:700}
+h1{font-size:23px;margin:6px 0 2px}
+h2{font-size:17px;color:var(--gold);margin:26px 0 8px}
+.sub{color:var(--dim);font-size:13px}
+.hero{width:100%;border-radius:14px;display:block;margin:12px 0 4px;background:#222;min-height:120px}
+.cap{font-size:11px;color:#6f7883;margin:0 0 14px}
+.badge{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px;margin-right:6px}
+.v-must{background:#7ee0c0;color:#10251f}
+.v-yes{background:#ffd166;color:#2a2000}
+.v-meh{background:#3a3f47;color:#dfe4ea}
+.v-skip{background:#5a2323;color:#ffb3b3}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.kv{display:grid;grid-template-columns:76px 1fr;gap:4px 10px;font-size:14px}
+.kv b{color:var(--dim);font-weight:500}
+.quote{border-left:3px solid var(--mint);padding-left:10px;color:#dfe4ea}
+.warn{border-left:3px solid #ff8a8a;background:#241417}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:block}
+.tile img{width:100%;height:104px;object-fit:cover;display:block;background:#222}
+.tile .t{padding:8px 9px;font-size:13px;font-weight:600;color:var(--txt);line-height:1.35}
+.tile .o{font-size:11px;color:var(--dim);padding:0 9px 9px;line-height:1.4}
+.btn{display:block;background:var(--gold);color:#111;text-align:center;font-weight:700;border-radius:10px;padding:10px;margin:16px 0}
+.btn2{display:inline-block;background:var(--card);border:1px solid var(--line);color:var(--gold);border-radius:9px;padding:8px 12px;font-size:13px;margin:4px 6px 0 0}
+.daybox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:12px 0}
+.daybox h3{margin:0 0 6px;font-size:16px}
+.sun{color:#ffd166}.rain{color:#8fb8ff}
+ul{margin:6px 0 6px 18px;padding:0}li{margin:3px 0}
+.tier{display:inline-block;width:26px;height:26px;line-height:26px;text-align:center;border-radius:7px;font-weight:800;margin-right:8px}
+.tS{background:#7ee0c0;color:#0b1a16}.tA{background:#ffd166;color:#2a2000}.tB{background:#3a3f47;color:#dfe4ea}.tC{background:#5a2323;color:#ffb3b3}
+.row{display:flex;align-items:flex-start;gap:8px;padding:9px 0;border-bottom:1px solid #23262b}
+.row:last-child{border:0}
+.small{font-size:12.5px;color:var(--dim)}
+footer{margin-top:34px;border-top:1px solid var(--line);padding-top:12px;font-size:11.5px;color:#6f7883}
+.pc{display:flex;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;margin:8px 0}
+.pcth{flex:0 0 92px}
+.pcth img{width:92px;height:92px;object-fit:cover;border-radius:9px;display:block;background:#222}
+.pci{flex:1;min-width:0}
+.pcn{font-weight:700;color:var(--txt);font-size:15px;display:block;line-height:1.3}
+.pcb{margin:3px 0 2px}
+.pcb .badge{font-size:10.5px;padding:1px 6px}
+.pco{font-size:12.5px;color:var(--dim);margin:2px 0 4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pcf{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:5px}
+.dist{font-size:12px;color:var(--mint)}
+.mm{background:#1d3a32;border:1px solid #2b6;color:#9fe6c4;border-radius:8px;padding:4px 9px;font-size:12px;white-space:nowrap;font-weight:700}
+.tabs{display:flex;gap:6px;margin:12px 0 6px}
+.tabs button{flex:1;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:8px;font-size:14px}
+.tabs button.on{background:var(--gold);color:#111;font-weight:700}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+.chips button{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:5px 11px;font-size:12.5px}
+.chips button.on{background:var(--mint);color:#0b1a16;font-weight:700}
+.chips button:disabled{opacity:.4}
+#geoBtn{width:100%;background:var(--mint);color:#0b1a16;font-weight:800;border:0;border-radius:10px;padding:11px;font-size:15px;margin-bottom:8px}
+</style></head>
+<body><div class="wrap"><div class="nav"><a href="index.html">懶人包</a><a href="guide.html">詳細攻略</a><a href="spots.html">全部景點</a><a href="weather.html">好天/落雨版</a><a href="rank.html">取捨分級</a><a href="places.html">地圖</a></div><h1>Phở Bắc Hải</h1>
+<div class="sub">Da Nang · 食 · 我嘅推薦度：★★</div>
+<img class="hero" src="img/banh-xeo.jpg" alt="Phở Bắc Hải" loading="lazy">
+<div class="cap">參考圖</div>
+<div><span class="badge v-meh">B 可去可不去</span></div>
+<div class="card"><div class="quote">185 Trần Phú</div></div>
+<div class="card"><h2 style="margin:0 0 6px;font-size:15px">實用資料</h2>185 Trần Phú。河粉老店，早餐或午餐。</div>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=16.066209,108.223822" target="_blank" rel="noopener">📍 開 Google Maps</a>
+<a class="btn2" href="spots.html">← 返全部景點</a> <a class="btn2" href="index.html">行程首頁</a>
+<footer>資料核實：2026/12/3。票價、時間以官網同日公告為準，出發前 24 小時再核一次。</footer></div></body></html>

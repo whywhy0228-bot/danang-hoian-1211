@@ -42,8 +42,27 @@ ul{margin:6px 0 6px 18px;padding:0}li{margin:3px 0}
 .row:last-child{border:0}
 .small{font-size:12.5px;color:var(--dim)}
 footer{margin-top:34px;border-top:1px solid var(--line);padding-top:12px;font-size:11.5px;color:#6f7883}
+.pc{display:flex;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;margin:8px 0}
+.pcth{flex:0 0 92px}
+.pcth img{width:92px;height:92px;object-fit:cover;border-radius:9px;display:block;background:#222}
+.pci{flex:1;min-width:0}
+.pcn{font-weight:700;color:var(--txt);font-size:15px;display:block;line-height:1.3}
+.pcb{margin:3px 0 2px}
+.pcb .badge{font-size:10.5px;padding:1px 6px}
+.pco{font-size:12.5px;color:var(--dim);margin:2px 0 4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pcf{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:5px}
+.dist{font-size:12px;color:var(--mint)}
+.mm{background:#1d3a32;border:1px solid #2b6;color:#9fe6c4;border-radius:8px;padding:4px 9px;font-size:12px;white-space:nowrap;font-weight:700}
+.tabs{display:flex;gap:6px;margin:12px 0 6px}
+.tabs button{flex:1;background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:8px;font-size:14px}
+.tabs button.on{background:var(--gold);color:#111;font-weight:700}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+.chips button{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:5px 11px;font-size:12.5px}
+.chips button.on{background:var(--mint);color:#0b1a16;font-weight:700}
+.chips button:disabled{opacity:.4}
+#geoBtn{width:100%;background:var(--mint);color:#0b1a16;font-weight:800;border:0;border-radius:10px;padding:11px;font-size:15px;margin-bottom:8px}
 </style></head>
-<body><div class="wrap"><div class="nav"><a href="index.html">懶人包</a><a href="guide.html">詳細攻略</a><a href="spots.html">景點圖鑑</a><a href="weather.html">好天/落雨版</a><a href="rank.html">取捨分級</a><a href="places.html">地圖</a></div><h1>好天／落雨版</h1>
+<body><div class="wrap"><div class="nav"><a href="index.html">懶人包</a><a href="guide.html">詳細攻略</a><a href="spots.html">全部景點</a><a href="weather.html">好天/落雨版</a><a href="rank.html">取捨分級</a><a href="places.html">地圖</a></div><h1>好天／落雨版</h1>
 <div class="sub">用 Open-Meteo 2026/12/3 預報，加上峴港 12 月氣候統計。每日出門前 07:00 再睇一次雷達。</div>
 <div class="card"><b>先講結論</b><br>峴港 12 月本來就係雨季：過去三年 12 月，有 24 至 28 日（31 日中）錄到至少 1mm 雨，月總雨量 244–392mm。但多數係短暫暴雨，唔係落足一日。你今次 12/7–11 嘅預報反而偏乾：12%、19%、30%、29%、47%，所以唔使改晒行程，只需要記住每日嘅「落雨替代品」。</div>
 <div class="daybox"><h3>D1 12/7（一） <span class="small">· 落雨機會 12% · 多雲，30°C</span></h3>
@@ -51,9 +70,9 @@ footer{margin-top:34px;border-top:1px solid var(--line);padding-top:12px;font-si
 <div class="rain"><b>🌧 落雨版</b><ul><li>泳池改室內；15:00 去 Vincom Plaza（10:00–22:00）行街兼避雨</li><li>龍橋夜景取消，Bếp Cuốn 之後直接返酒店；Cửa Ngõ 有室內位</li></ul></div></div><div class="daybox"><h3>D2 12/8（二） <span class="small">· 落雨機會 19% · 多雲間晴，30°C</span></h3>
 <div class="sun"><b>☀️ 好天版</b><ul><li>10:30 Classic 咖啡班 → 12:20 Thìa Gỗ → 13:20 五行山 → 15:20 Àla → 16:00 Onda → 17:40 Bà Lan → 19:30 Mr.Anh → Sky36（可選）</li><li>五行山要行樓梯，好天先好去；落雨改室內博物館</li></ul></div>
 <div class="rain"><b>🌧 落雨版</b><ul><li>五行山改占婆博物館（60k，室內，17:00 關）或者 Vincom</li><li>Onda、咖啡班、餐廳全部室內，照去；Sky36 有蓋</li></ul></div></div><div class="daybox"><h3>D3 12/9（三） <span class="small">· 落雨機會 30% · 可能有短暫小雨，29°C</span></h3>
-<div class="sun"><b>☀️ 好天版</b><ul><li>10:45 占婆博物館 → 12:30 Hangart 午餐＋足底按摩 → 15:15 Hotel Royal → 16:15 椰子船 → 18:30 古城 → 18:45 懷河小船 → 19:15 Mango Mango → 20:30 燈籠慢行</li><li>呢晚係全程唯一可以慢慢行古城嘅晚上，唔好排死</li></ul></div>
+<div class="sun"><b>☀️ 好天版</b><ul><li>10:45 占婆博物館 → 12:30 Hangart 午餐＋足底按摩 → 15:15 Hotel Royal → 15:45 TO Design 度身 → 16:25 椰子船 → 18:30 古城 → 18:45 懷河小船 → 19:15 Mango Mango → 20:30 燈籠慢行</li><li>呢晚係全程唯一可以慢慢行古城嘅晚上，唔好排死</li></ul></div>
 <div class="rain"><b>🌧 落雨版</b><ul><li>取消椰子船，留酒店泳池或者 17:30 提早入古城</li><li>古城落雨反而少人，燈籠倒影更靚，帶傘；Hangart 同博物館室內</li></ul></div></div><div class="daybox"><h3>D4 12/10（四） <span class="small">· 落雨機會 29% · 多雲，29°C</span></h3>
-<div class="sun"><b>☀️ 好天版</b><ul><li>09:35 Madam Khanh → 10:20 古城 3 個景點 → 11:45 Mót → 12:15 Uncle Huân → 13:00 裁縫 → 14:10 Cao Lầu → 15:15 Roastery → 16:00 DENOVO → 18:15 晚餐 → 19:25 Grab → 20:00 回憶秀</li><li>回憶秀露天，天清睇最靚；落雨要睇官方公告</li></ul></div>
+<div class="sun"><b>☀️ 好天版</b><ul><li>09:35 Madam Khanh → 10:20 古城 3 個景點 → 12:15 Uncle Huân → 13:00 裁縫 → 14:10 Cao Lầu → 15:15 Roastery → 16:00 DENOVO → 18:15 晚餐 → 19:25 Grab → 20:00 回憶秀</li><li>回憶秀露天，天清睇最靚；落雨要睇官方公告</li></ul></div>
 <div class="rain"><b>🌧 落雨版</b><ul><li>古城行程照去，大部分店有簷篷；裁縫、咖啡、spa 全部室內</li><li>回憶秀大雨會取消或改期，17:00 睇 Hoi An Memories Land Facebook；取消就改晚餐＋夜市</li></ul></div></div><div class="daybox"><h3>D5 12/11（五） <span class="small">· 落雨機會 47% · 可能有雨，28°C</span></h3>
 <div class="sun"><b>☀️ 好天版</b><ul><li>09:30 Moments → 10:10 Marou → 10:40 取衫 → 11:20 Cơm Gà → 12:30 出發 → 13:20 GO! → 14:05 Bún Bò → 14:50 粉紅教堂 → 15:25 機場</li><li>呢日雨機會最高，行程本身已經室內為主</li></ul></div>
 <div class="rain"><b>🌧 落雨版</b><ul><li>粉紅教堂取消，GO! 之後直接去機場</li><li>機場 15:00 到，起飛前 3 小時，夠緩衝；Bún Bò 室內</li></ul></div></div>

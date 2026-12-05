@@ -503,7 +503,7 @@ footer{margin-top:34px;border-top:1px solid var(--line);padding-top:12px;font-si
       var km=hav(la,lo,parseFloat(c.dataset.lat),parseFloat(c.dataset.lng));
       c.dataset.km=km;
       var el=c.querySelector('.dist');
-      var mins=Math.max(2,Math.round(km/0.33+1));
+      var mins=Math.max(2,Math.round(km<=5 ? km/0.32+1 : km/0.67+2));
       el.textContent='距離 '+fmt(km)+' · 車約 '+mins+' 分';
       el.classList.add('on');
     });

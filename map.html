@@ -120,6 +120,7 @@ document.querySelectorAll('#filters button').forEach(btn => {
       if (d === 'all' || String(k) === String(d)) map.addLayer(g); else map.removeLayer(g);
     });
     if (d === 'all') map.fitBounds(all.getBounds(), {padding:[24,24]});
+    else if (groups[d]) map.fitBounds(groups[d].getBounds(), {padding:[24,24]});
   });
 });
 </script><footer>資料核實：2026/12/3。票價、時間以官網同日公告為準，出發前 24 小時再核一次。</footer></div></body></html>

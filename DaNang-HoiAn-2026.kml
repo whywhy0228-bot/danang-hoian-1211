@@ -95,12 +95,6 @@
       <Point><coordinates>108.2430715,16.0749852,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>AHN Coffee（18 Lê Bình） ★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>18 Lê Bình。**4.9 分／127 評價**（review 少但評分最高），07:00–22:00。離 Nhà An 行 2 分鐘，酒店 1.4 公里。想要多評價可揀 NAM house Cafe（4.7／1,999，3.8 公里）。<br/><a href="https://www.google.com/maps/search/?api=1&query=AHN%20Coffee%2C%2018%20L%C3%AA%20B%C3%ACnh%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
-      <styleUrl>#s_d1</styleUrl>
-      <Point><coordinates>108.2421699,16.0746636,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
       <name>The Roof - Da Nang ★★</name>
       <description><![CDATA[<b>Da Nang</b><br/>**4.8 分／2,104 評價**，14:00–01:30。天台 bar，2.09 公里；D1 21:00 可選，星期一冇 DJ。想睇夜景又唔想迫 Sky36 可以揀。<br/><a href="https://www.google.com/maps/search/?api=1&query=The%20Roof%20-%20Da%20Nang%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d1</styleUrl>
@@ -191,12 +185,6 @@
       <description><![CDATA[<b>Da Nang</b><br/>Võ Nguyên Giáp 海邊。**4.8 分／2,451 評價**，07:00–02:00。離 Le Sands 1.39 公里（行 17 分鐘／Grab 5 分鐘），D2 夜晚首選。<br/><a href="https://www.google.com/maps/search/?api=1&query=Malibu%20Beach%20Club%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d2</styleUrl>
       <Point><coordinates>108.2461281,16.0738647,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>Sky36 ★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>34-36 Bạch Đằng（Novotel 36 樓），峴港最高天台吧。18:00 開門至 02:00；12 月日落約 17:15，18:00 去到係夜景，21:00 後變 DJ 場（想靜就早去）。一杯雞尾酒約 250-350k。<br/><a href="https://www.google.com/maps/search/?api=1&query=Sky36%2C%2034-36%20B%E1%BA%A1ch%20%C4%90%E1%BA%B1ng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
-      <styleUrl>#s_d2</styleUrl>
-      <Point><coordinates>108.223835,16.077186,0</coordinates></Point>
     </Placemark>
   </Folder>
   <Folder><name>D3 12/9 美山→會安</name>
@@ -453,6 +441,12 @@
       <Point><coordinates>108.2217,16.0651,0</coordinates></Point>
     </Placemark>
     <Placemark>
+      <name>AHN Coffee（18 Lê Bình） ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>18 Lê Bình。4.9 分但只有 127 評價，未達 1,000 門檻，已由 Cửa Ngõ（4.7／1,743）取代。07:00–22:00，離 Nhà An 行 2 分鐘；想試都可以，但唔排入時間表。<br/><a href="https://www.google.com/maps/search/?api=1&query=AHN%20Coffee%2C%2018%20L%C3%AA%20B%C3%ACnh%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d0</styleUrl>
+      <Point><coordinates>108.2421699,16.0746636,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
       <name>Vấn Cocktail Bar ★★</name>
       <description><![CDATA[<b>Da Nang</b><br/>**4.9 分／1,630 評價**，19:00–02:00。認真飲 cocktail 嘅選擇，3.06 公里。<br/><a href="https://www.google.com/maps/search/?api=1&query=V%E1%BA%A5n%20Cocktail%20Bar%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d0</styleUrl>
@@ -469,6 +463,12 @@
       <description><![CDATA[<b>Da Nang</b><br/>免費，約 6:00-17:30。67 米高觀音像，一邊山一邊海。**注意：海岸向東，日落喺城市後面，呢度唔係真正日落點；觀音正面下午背光。** 想睇觀音可 D1 16:00-17:15 去，當寺廟＋海灣景。<br/><a href="https://www.google.com/maps/search/?api=1&query=Ch%C3%B9a%20Linh%20%E1%BB%A8ng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d0</styleUrl>
       <Point><coordinates>108.276953,16.099668,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Sky36 ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>34-36 Bạch Đằng（Novotel 36 樓），峴港最高天台吧。4.4 分／3,278 評價，未達 4.5 門檻，唔排入時間表；想睇景可以自己去，18:00 開到 02:00，一杯雞尾酒約 250-350k。<br/><a href="https://www.google.com/maps/search/?api=1&query=Sky36%2C%2034-36%20B%E1%BA%A1ch%20%C4%90%E1%BA%B1ng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d0</styleUrl>
+      <Point><coordinates>108.223835,16.077186,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>Phin Coffee Class（後備） ★★</name>

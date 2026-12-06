@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>峴港・會安 D4 12/10 會安</name>
+  <description>由 19 條 IG reel 抽出嘅地點。★=必去 ★★=推薦 ★★★=唔去唔得</description>
+  <Style id="s_d1">
+    <IconStyle><color>ffc0e07e</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/green-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d2">
+    <IconStyle><color>ff66d1ff</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/yellow-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d3">
+    <IconStyle><color>ffffb88f</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blue-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d4">
+    <IconStyle><color>ff7a9fff</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/orange-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d5">
+    <IconStyle><color>ffff9bc7</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d0">
+    <IconStyle><color>ffada39a</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/gray-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Folder><name>D4 12/10 會安</name>
+    <Placemark>
+      <name>Madam Khanh - The Banh Mi Queen ★★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>115 Trần Cao Vân。會安法包女王，兩個 reel 都推。早餐去。<br/><a href="https://www.google.com/maps/search/?api=1&query=Madam%20Khanh%20-%20The%20Banh%20Mi%20Queen%2C%20115%20Tr%E1%BA%A7n%20Cao%20V%C3%A2n%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d4</styleUrl>
+      <Point><coordinates>108.327913,15.880633,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Hoi An Roastery ★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>135 Trần Phú（古城內，近日本橋）。**4.3 分／1,649 評價**，營業至 20:30。已由 Olivier Coffee（4.9／1,281）取代。另有 84 Trần Cao Vân 分店。<br/><a href="https://www.google.com/maps/search/?api=1&query=Hoi%20An%20Roastery%2C%20135%20Tr%E1%BA%A7n%20Ph%C3%BA%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d4</styleUrl>
+      <Point><coordinates>108.327078,15.877059,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>An Bang Beach ★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>12 月浪大，落唔到水。想吹海風飲杯嘢先好去。<br/><a href="https://www.google.com/maps/search/?api=1&query=An%20Bang%20Beach%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d4</styleUrl>
+      <Point><coordinates>108.340649,15.913607,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Uncle Huân Coffee（Cà Phê Cậu Huân） ★★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>675 Hai Bà Trưng, 會安古城。4.9 分，07:00 開，雞蛋咖啡最出名，一杯 35-45k。+84 905 417 794。<br/><a href="https://www.google.com/maps/search/?api=1&query=Uncle%20Hu%C3%A2n%20Coffee%2C%20675%20Hai%20B%C3%A0%20Tr%C6%B0ng%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d4</styleUrl>
+      <Point><coordinates>108.326786,15.878013,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Cao Lầu Không Gian Xanh ★★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>687 Hai Bà Trưng, 會安古城。**4.4 分／1,892 評價**，08:00 開，高樓麵＋廣南麵，人均 HK$40-60。已由 Bá Lễ（4.7／2,905）取代。+84 824 046 121。<br/><a href="https://www.google.com/maps/search/?api=1&query=Cao%20L%E1%BA%A7u%20Kh%C3%B4ng%20Gian%20Xanh%2C%20687%20Hai%20B%C3%A0%20Tr%C6%B0ng%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d4</styleUrl>
+      <Point><coordinates>108.32681,15.87731,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>DENOVO SPA ★★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>55 Hoàng Diệu, 會安。4.9 分，**09:00–23:00**（Maps 2026/12/5），60 分鐘按腳約 300k（估算）。+84 905 679 904。古城東邊行 10 分鐘。<br/><a href="https://www.google.com/maps/search/?api=1&query=DENOVO%20SPA%2C%2055%20Ho%C3%A0ng%20Di%E1%BB%87u%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d4</styleUrl>
+      <Point><coordinates>108.33319,15.87631,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Mót Hội An 蓮花茶 ★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>150 Trần Phú, Minh An（日本橋向東行 130 米）。每日 09:00-22:00，蓮花／檸檬草涼茶約 25-35k，竹飲管＋新鮮花瓣。古城邊行邊飲。<br/><a href="https://www.google.com/maps/search/?api=1&query=M%C3%B3t%20H%E1%BB%99i%20An%2C%20150%20Tr%E1%BA%A7n%20Ph%C3%BA%2C%20Minh%20An%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d4</styleUrl>
+      <Point><coordinates>108.3272915,15.8771565,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Five Senses Spa Hoi An ★★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>14 Phan Bội Châu，會安古城邊。4.9 分／25,000+ 評價。**Four Hands Duo Therapy（四手）90 分鐘 1,395,000₫／人**、60 分鐘 945,000₫；Couples Relaxation 90 分鐘 1,545,000₫／對。電話／Zalo 0356022423，fivesensesspahoian@gmail.com。**四手＝一位客人配 2 位師傅，2 人要 4 位師傅，一定要提前訂。**<br/><a href="https://www.google.com/maps/search/?api=1&query=Five%20Senses%20Spa%20Hoi%20An%2C%2014%20Phan%20B%E1%BB%99i%20Ch%C3%A2u%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d4</styleUrl>
+      <Point><coordinates>108.3283,15.8776,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Quán Cao lầu Bá Lễ ★★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>會安古城邊。**4.7 分／2,905 評價**，11:00–21:30。正宗高樓麵，取代原本 4.4 分嘅 Không Gian Xanh。<br/><a href="https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20Cao%20l%E1%BA%A7u%20B%C3%A1%20L%E1%BB%85%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d4</styleUrl>
+      <Point><coordinates>108.3294126,15.8794816,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Olivier Coffee ★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>會安古城南邊。**4.9 分／1,281 評價**，08:00–17:30。取代 4.3 分嘅 Hoi An Roastery 本店。<br/><a href="https://www.google.com/maps/search/?api=1&query=Olivier%20Coffee%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d4</styleUrl>
+      <Point><coordinates>108.3318154,15.8721956,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Cơm Linh - Vietnamese Restaurant ★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>會安古城內。**4.6 分／4,696 評價**，10:30–20:00（有一日休）。D4 早晚餐。<br/><a href="https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20Linh%20-%20Vietnamese%20Restaurant%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d4</styleUrl>
+      <Point><coordinates>108.3295206,15.8785146,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Speakeasy Moon Bar ★★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>會安古城。**5.0 分／1,481 評價**，16:00–01:30。D4 睇完回憶秀返古城最啱，離古城中心 208 米。<br/><a href="https://www.google.com/maps/search/?api=1&query=Speakeasy%20Moon%20Bar%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d4</styleUrl>
+      <Point><coordinates>108.3270467,15.875717,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Herbal Spa Hoi An ★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>48 Bà Triệu（古城北邊，行 10 分鐘）。越式傳統按摩，價錢中檔，營業至 22:00。<br/><a href="https://www.google.com/maps/search/?api=1&query=Herbal%20Spa%20Hoi%20An%2C%2048%20B%C3%A0%20Tri%E1%BB%87u%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d4</styleUrl>
+      <Point><coordinates>108.324658,15.881822,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Hoi An Memories Land（會安回憶秀） ★★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>200 Nguyễn Tri Phương, Cẩm Nam。演出 20:00-21:00，園區 16:00-22:00，星期二休演。現場 ECO 600k／HIGH 750k／VIP 1.2M；KKday HK$163 起（10% off，2 天前免費取消）。憑證到正門外售票櫃位換紙本票，19:00 到、19:40 入場。ECO 露天，HIGH 兩排有遮雨棚，VIP 有頂篷。<br/><a href="https://www.google.com/maps/search/?api=1&query=Hoi%20An%20Memories%20Land%2C%20200%20Nguy%E1%BB%85n%20Tri%20Ph%C6%B0%C6%A1ng%2C%20C%E1%BA%A9m%20Nam%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d4</styleUrl>
+      <Point><coordinates>108.339981,15.875062,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Tra Que 蔬菜村 ★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>由酒店踩單車 15 分鐘（酒店有免費單車）。香草田＋農村生活，好 chill，唔使門票（入場 30k）。<br/><a href="https://www.google.com/maps/search/?api=1&query=Tra%20Que%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d4</styleUrl>
+      <Point><coordinates>108.337735,15.902179,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+</Document></kml>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>峴港・會安 D2 12/8 峴港</name>
+  <description>由 19 條 IG reel 抽出嘅地點。★=必去 ★★=推薦 ★★★=唔去唔得</description>
+  <Style id="s_d1">
+    <IconStyle><color>ffc0e07e</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/green-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d2">
+    <IconStyle><color>ff66d1ff</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/yellow-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d3">
+    <IconStyle><color>ffffb88f</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blue-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d4">
+    <IconStyle><color>ff7a9fff</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/orange-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d5">
+    <IconStyle><color>ffff9bc7</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d0">
+    <IconStyle><color>ffada39a</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/gray-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Folder><name>D2 12/8 峴港</name>
+    <Placemark>
+      <name>Ngũ Hành Sơn 五行山 ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>入口喺 Huyền Trân Công Chúa（玻璃電梯）。門票 40k＋電梯單程 15k／來回 30k＋Âm Phủ 地獄洞 20k（另計，一人全包 90k）。07:00–17:30（Maps 2026/12/5）。預 2-2.5 小時：洞窟＋佛塔＋大理石工藝。早上 8-9 點去避太陽。<br/><a href="https://www.google.com/maps/search/?api=1&query=Ng%C5%A9%20H%C3%A0nh%20S%C6%A1n%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d2</styleUrl>
+      <Point><coordinates>108.26437,16.003244,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Mì Quảng 1A ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>5 Hải Phòng。廣南麵，中越地道麵食。<br/><a href="https://www.google.com/maps/search/?api=1&query=M%C3%AC%20Qu%E1%BA%A3ng%201A%2C%205%20H%E1%BA%A3i%20Ph%C3%B2ng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d2</styleUrl>
+      <Point><coordinates>108.219128,16.072381,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Phở Bắc Hải ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>185 Trần Phú。河粉老店，早餐或午餐。<br/><a href="https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20B%E1%BA%AFc%20H%E1%BA%A3i%2C%20185%20Tr%E1%BA%A7n%20Ph%C3%BA%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d2</styleUrl>
+      <Point><coordinates>108.223822,16.066209,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Trees Spa Da Nang ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>301 Đình Nghệ。越式洗頭 45 分鐘約 HK$40（160 台幣），包按摩＋小點心。全條 reel 投票第一。<br/><a href="https://www.google.com/maps/search/?api=1&query=Trees%20Spa%20Da%20Nang%2C%20301%20%C4%90%C3%ACnh%20Ngh%E1%BB%87%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d2</styleUrl>
+      <Point><coordinates>108.234625,16.07,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Onda Signature Massage ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>142 Bạch Đằng，漢市場行 2 分鐘。90 分鐘 **600k（足按）／750k（香薰）**（官網 2026/12/5）；10:00–12:30 happy hour 7 折。2 人同行送單程接送。至少提前一星期預約。<br/><a href="https://www.google.com/maps/search/?api=1&query=Onda%20Signature%20Massage%2C%20142%20B%E1%BA%A1ch%20%C4%90%E1%BA%B1ng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d2</styleUrl>
+      <Point><coordinates>108.2247,16.0677,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Mộc Quán Seafood ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>26 Tô Hiến Thành。海鮮，記得訂位＋帶現金。<br/><a href="https://www.google.com/maps/search/?api=1&query=M%E1%BB%99c%20Qu%C3%A1n%20Seafood%2C%2026%20T%C3%B4%20Hi%E1%BA%BFn%20Th%C3%A0nh%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d2</styleUrl>
+      <Point><coordinates>108.241487,16.063946,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>XLIII Specialty Coffee ★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>422 Ngô Thì Sĩ。精品咖啡，中價位。<br/><a href="https://www.google.com/maps/search/?api=1&query=XLIII%20Specialty%20Coffee%2C%20422%20Ng%C3%B4%20Th%C3%AC%20S%C4%A9%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d2</styleUrl>
+      <Point><coordinates>108.245976,16.048078,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>A Station Coffee ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>D15 An Thượng 34。平價咖啡約 HK$20，852jap 推介。7:00-19:00。<br/><a href="https://www.google.com/maps/search/?api=1&query=A%20Station%20Coffee%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d2</styleUrl>
+      <Point><coordinates>108.244,16.049375,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Chợ Hàn 漢市場 ★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>119 Trần Phú。852jap：好逼好焗，但行 10 分鐘可以。唔使特登，順路先入。<br/><a href="https://www.google.com/maps/search/?api=1&query=Ch%E1%BB%A3%20H%C3%A0n%2C%20119%20Tr%E1%BA%A7n%20Ph%C3%BA%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d2</styleUrl>
+      <Point><coordinates>108.224389,16.068261,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Nhà hàng Mr.Anh ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>340 Ông Ích Khiêm, Thanh Khê。4.8 分，**10:30–20:00**（Maps 2026/12/5），本地越菜，多家庭客，環境樸實。+84 934 951 751。兩人大約 HK$300-400。<br/><a href="https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20h%C3%A0ng%20Mr.Anh%2C%20340%20%C3%94ng%20%C3%8Dch%20Khi%C3%AAm%2C%20Thanh%20Kh%C3%AA%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d2</styleUrl>
+      <Point><coordinates>108.213784,16.067769,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Classic Coffee Class 咖啡工作坊 ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>436 Ngô Quyền, An Hải（離 Le Sands 只 800 米）。90 分鐘英文班，4 種越南咖啡：phin 滴漏、蛋咖啡、鹽咖啡。Standard 450k／人（約 HK$137），Private 1.8M／2 人。每日 4 場：08:00／10:30／13:00／15:30。classiccoffeeclass.com 訂，+84 799 949 962。Google 5.0。<br/><a href="https://www.google.com/maps/search/?api=1&query=Classic%20Coffee%20Class%2C%20436%20Ng%C3%B4%20Quy%E1%BB%81n%2C%20An%20H%E1%BA%A3i%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d2</styleUrl>
+      <Point><coordinates>108.2401726,16.0866035,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Thìa Gỗ ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>53 Phan Thúc Duyện, Ngũ Hành Sơn。4.7 分，10:00 開。河粉、春卷、越式煎餅，人均約 HK$90。同 Phin Coffee Class 隔籬。<br/><a href="https://www.google.com/maps/search/?api=1&query=Th%C3%ACa%20G%E1%BB%97%2C%2053%20Phan%20Th%C3%BAc%20Duy%E1%BB%87n%2C%20Ng%C5%A9%20H%C3%A0nh%20S%C6%A1n%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d2</styleUrl>
+      <Point><coordinates>108.24156,16.05294,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Malibu Beach Club ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>Võ Nguyên Giáp 海邊。**4.8 分／2,451 評價**，07:00–02:00。離 Le Sands 1.39 公里（行 17 分鐘／Grab 5 分鐘），D2 夜晚首選。<br/><a href="https://www.google.com/maps/search/?api=1&query=Malibu%20Beach%20Club%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d2</styleUrl>
+      <Point><coordinates>108.2461281,16.0738647,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Sky36 ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>34-36 Bạch Đằng（Novotel 36 樓），峴港最高天台吧。18:00 開門至 02:00；12 月日落約 17:15，18:00 去到係夜景，21:00 後變 DJ 場（想靜就早去）。一杯雞尾酒約 250-350k。<br/><a href="https://www.google.com/maps/search/?api=1&query=Sky36%2C%2034-36%20B%E1%BA%A1ch%20%C4%90%E1%BA%B1ng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d2</styleUrl>
+      <Point><coordinates>108.223835,16.077186,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+</Document></kml>

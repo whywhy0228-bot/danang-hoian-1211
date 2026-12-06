@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>峴港・會安 D3 12/9 美山→會安</name>
+  <description>由 19 條 IG reel 抽出嘅地點。★=必去 ★★=推薦 ★★★=唔去唔得</description>
+  <Style id="s_d1">
+    <IconStyle><color>ffc0e07e</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/green-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d2">
+    <IconStyle><color>ff66d1ff</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/yellow-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d3">
+    <IconStyle><color>ffffb88f</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blue-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d4">
+    <IconStyle><color>ff7a9fff</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/orange-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d5">
+    <IconStyle><color>ffff9bc7</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d0">
+    <IconStyle><color>ffada39a</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/gray-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Folder><name>D3 12/9 美山→會安</name>
+    <Placemark>
+      <name>Mỹ Sơn Sanctuary 美山聖地 ★★★</name>
+      <description><![CDATA[<b>My Son</b><br/>占婆遺址，6:00-17:00，國際遊客門票 150k VND。8:00-9:30 去最好，唔熱又少團。由峴港去約 1 小時 10 分。<br/><a href="https://www.google.com/maps/search/?api=1&query=M%E1%BB%B9%20S%C6%A1n%20Sanctuary%2C%20Duy%20Xuy%C3%AAn%2C%20Qu%E1%BA%A3ng%20Nam%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d3</styleUrl>
+      <Point><coordinates>108.119315,15.768782,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>The Hangart（手工藝工作坊） ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>KM0 Thanh Niên／Lạc Long Quân, Điện Bàn Đông（The Luxury Collection Danang 內）。Café／參觀 07:00 起、工作坊 09:30 起、18:00 關門。**要網上預約**：thehangart.com/booking（email 確認）／booking@thehangart.com／+84 866 411 579。15 種工作坊，價錢未計 8% VAT：**Dầu Gió 精油＋藥草泡腳＋按摩 90′ 555k**（我哋揀呢個）、薑／艾草膏＋泡腳＋按摩 90′ 555k、天然染 780k、藍染 950k、木版畫 395k、陶藝 395–555k、造紙＋筆記簿 555k、手繡 555k、漆畫 670k、木作 555–670k、草本皂 555k、紙燈籠 555–655k、咖啡＋畫 395k、馬賽克 285–395k。<br/><a href="https://www.google.com/maps/search/?api=1&query=The%20Hangart%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d3</styleUrl>
+      <Point><coordinates>108.2871827,15.9646538,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Morning Glory Signature ★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>41 Nguyễn Phúc Chu。**4.5 分／2,115 評價**，會安最出名餐廳之一，三層唔使等位。高樓麵同白玫瑰餃子一般，其他越南菜好食。<br/><a href="https://www.google.com/maps/search/?api=1&query=Morning%20Glory%20Signature%2C%2041%20Nguy%E1%BB%85n%20Ph%C3%BAc%20Chu%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d3</styleUrl>
+      <Point><coordinates>108.326061,15.875966,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TO Design and Tailoring ★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>45 Phan Châu Trinh。5.0 分（169 個評價）訂製服。落單要預 1-2 日，所以第一日到就要去。<br/><a href="https://www.google.com/maps/search/?api=1&query=TO%20Design%20and%20Tailoring%2C%2045%20Phan%20Ch%C3%A2u%20Trinh%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d3</styleUrl>
+      <Point><coordinates>108.329625,15.87825,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>椰子船 Cẩm Thanh ★★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>Rừng Dừa Bảy Mẫu（椰林七畝）。船費約 150k／隻（2 人、45 分鐘）／180k（60 分鐘），森林入場 30k／人。**價錢係 reel 數，營運商好多間、官網無公開價，當參考、現場為準。**加錢玩 60 秒自轉。黃昏去最靚。<br/><a href="https://www.google.com/maps/search/?api=1&query=C%E1%BA%A9m%20Thanh%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d3</styleUrl>
+      <Point><coordinates>108.376803,15.876106,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Hoi An Old Town 會安古城 ★★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>入古鎮費：**120k＝古鎮＋5 個景點；80k＝古鎮＋3 個景點**（2026/8/10 起每景點 20k；純行街、食飯、購物唔使買）。夜晚燈籠全開，懷河放水燈。注意：農曆 14 號嘅「燈籠節」係 12/22，你唔啱；12/3-6 嘅國際燈籠節都完咗。<br/><a href="https://www.google.com/maps/search/?api=1&query=Hoi%20An%20Old%20Town%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d3</styleUrl>
+      <Point><coordinates>108.328663,15.877129,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Market Bar - Market Terrace ★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>會安河邊。**4.7 分／1,069 評價**，16:00–23:00。D3 食完飯行過去，早收。<br/><a href="https://www.google.com/maps/search/?api=1&query=Market%20Bar%20-%20Market%20Terrace%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d3</styleUrl>
+      <Point><coordinates>108.3327747,15.8767267,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Hotel Royal Hoi An - The Legacy by the River ★★★</name>
+      <description><![CDATA[<b>Hoi An</b><br/>39 Đào Duy Từ。行去古城 12-15 分鐘（1km），沿河邊行好舒服。夜晚返酒店嗌 Grab 30-40k。<br/><a href="https://www.google.com/maps/search/?api=1&query=Hotel%20Royal%20Hoi%20An%20-%20The%20Legacy%20by%20the%20River%2C%2039%20%C4%90%C3%A0o%20Duy%20T%E1%BB%AB%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d3</styleUrl>
+      <Point><coordinates>108.319842,15.876671,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Bảo tàng Điêu khắc Chăm 占婆博物館 ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>02 đường 2 Tháng 9。**7:00–17:00 每日**，門票 **60k**（官網 2026 價，外國人同價）。占婆王國石雕，室內有冷氣，1 小時行完。落雨最佳 backup。<br/><a href="https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o%20t%C3%A0ng%20%C4%90i%C3%AAu%20kh%E1%BA%AFc%20Ch%C4%83m%2C%2002%20%C4%91%C6%B0%E1%BB%9Dng%202%20Th%C3%A1ng%209%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d3</styleUrl>
+      <Point><coordinates>108.223084,16.060121,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+</Document></kml>

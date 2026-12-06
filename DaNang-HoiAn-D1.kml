@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>峴港・會安 D1 12/7 峴港</name>
+  <description>由 19 條 IG reel 抽出嘅地點。★=必去 ★★=推薦 ★★★=唔去唔得</description>
+  <Style id="s_d1">
+    <IconStyle><color>ffc0e07e</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/green-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d2">
+    <IconStyle><color>ff66d1ff</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/yellow-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d3">
+    <IconStyle><color>ffffb88f</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blue-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d4">
+    <IconStyle><color>ff7a9fff</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/orange-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d5">
+    <IconStyle><color>ffff9bc7</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d0">
+    <IconStyle><color>ffada39a</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/gray-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Folder><name>D1 12/7 峴港</name>
+    <Placemark>
+      <name>Bếp Cuốn Đà Nẵng ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>31-33 Trần Bạch Đằng。MICHELIN Selected 2025/26 越南家常菜，3 條 reel 都推。**10:30–21:00**（Google Maps 2026/12/5；19:00 入座冇問題）。電話 0702 689 989（+84 702 689 989）。人均 &lt;HK$100。蒜香牛油蝦必點。碌卡收手續費，帶現金。**唔好訂錯 Sài Gòn 分店（76 Võ Văn Tần）。**<br/><a href="https://www.google.com/maps/search/?api=1&query=B%E1%BA%BFp%20Cu%E1%BB%91n%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%2031-33%20Tr%E1%BA%A7n%20B%E1%BA%A1ch%20%C4%90%E1%BA%B1ng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d1</styleUrl>
+      <Point><coordinates>108.245227,16.057878,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Bánh mỳ Bà Lan ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>62 Trưng Nữ Vương。越南法包名店，營業至 23:00。**Google 只有 4.1 分／937 評價**，唔再排入時間表，想食先當後備。<br/><a href="https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20m%E1%BB%B3%20B%C3%A0%20Lan%2C%2062%20Tr%C6%B0ng%20N%E1%BB%AF%20V%C6%B0%C6%A1ng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d1</styleUrl>
+      <Point><coordinates>108.2218,16.059632,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Àla Cafe ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>27 kiệt 113 Nguyễn Chí Thanh。得獎咖啡店，ceremonial grade 抹茶約 HK$20。<br/><a href="https://www.google.com/maps/search/?api=1&query=%C3%80la%20Cafe%2C%2027%20ki%E1%BB%87t%20113%20Nguy%E1%BB%85n%20Ch%C3%AD%20Thanh%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d1</styleUrl>
+      <Point><coordinates>108.221715,16.073674,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Cầu Rồng 龍橋 ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>夜晚亮燈好靚，行漢江邊。噴火固定係星期五、六、日 21:00（約 15 分鐘）。你 7-9 號喺峴港係 Mon-Wed，正常冇得睇；有傳 2026 年 12 月起加開星期二、三，未經官方確認，到酒店問一問。<br/><a href="https://www.google.com/maps/search/?api=1&query=C%E1%BA%A7u%20R%E1%BB%93ng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d1</styleUrl>
+      <Point><coordinates>108.227898,16.061168,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Cộng Cà Phê ★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>越南連鎖，椰子咖啡 signature。行到邊都有一間，唔使特登去。<br/><a href="https://www.google.com/maps/search/?api=1&query=C%E1%BB%99ng%20C%C3%A0%20Ph%C3%AA%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d1</styleUrl>
+      <Point><coordinates>108.224971,16.069025,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Tân Coffee（248 Hồ Nghinh） ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>248 Hồ Nghinh（安海郡）。順化過江龍 tan. 分店，**Google 4.2 分／1,295 評價**，08:00–22:00，鹽咖啡 35k、椰子咖啡 49k。酒店行路 25 分鐘／Grab 6 分鐘。另一間喺 10 Nguyễn Thiện Thuật（海洲郡）。<br/><a href="https://www.google.com/maps/search/?api=1&query=T%C3%A2n%20Coffee%2C%20248%20H%E1%BB%93%20Nghinh%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d1</styleUrl>
+      <Point><coordinates>108.243072,16.065935,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Cửa Ngõ Café ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>65/115 Tô Hiến Thành, An Hải。4.7 分，06:30 開，摩洛哥風打卡，飲品 45-65k。Bếp Cuốn 行 4 分鐘。<br/><a href="https://www.google.com/maps/search/?api=1&query=C%E1%BB%ADa%20Ng%C3%B5%20Caf%C3%A9%2C%2065/115%20T%C3%B4%20Hi%E1%BA%BFn%20Th%C3%A0nh%2C%20An%20H%E1%BA%A3i%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d1</styleUrl>
+      <Point><coordinates>108.24456,16.05956,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Le Sands Oceanfront Danang Hotel ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>28 Võ Nguyên Giáp, Sơn Trà。就喺美溪海灘上，房價約 HK$460-600／晚。機場 7.5km（Grab 約 20 分鐘，120-150k）。注意：呢段係美溪最旺嘅一段，公眾沙灘人多，用酒店泳池／私人段好過。<br/><a href="https://www.google.com/maps/search/?api=1&query=Le%20Sands%20Oceanfront%20Danang%20Hotel%2C%2028%20V%C3%B5%20Nguy%C3%AAn%20Gi%C3%A1p%2C%20S%C6%A1n%20Tr%C3%A0%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d1</styleUrl>
+      <Point><coordinates>108.248375,16.086163,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Nhà An - Vietnamese local food ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>101 Hồ Nghinh。**4.8 分／4,426 評價**，10:00–23:00。越南菜＋素食，落地第一餐首選；離 Le Sands 1.4 公里（Grab 6 分鐘）。<br/><a href="https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20An%20-%20Vietnamese%20local%20food%2C%20101%20H%E1%BB%93%20Nghinh%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d1</styleUrl>
+      <Point><coordinates>108.2430715,16.0749852,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>AHN Coffee（18 Lê Bình） ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>18 Lê Bình。**4.9 分／127 評價**（review 少但評分最高），07:00–22:00。離 Nhà An 行 2 分鐘，酒店 1.4 公里。想要多評價可揀 NAM house Cafe（4.7／1,999，3.8 公里）。<br/><a href="https://www.google.com/maps/search/?api=1&query=AHN%20Coffee%2C%2018%20L%C3%AA%20B%C3%ACnh%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d1</styleUrl>
+      <Point><coordinates>108.2421699,16.0746636,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>The Roof - Da Nang ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>**4.8 分／2,104 評價**，14:00–01:30。天台 bar，2.09 公里；D1 21:00 可選，星期一冇 DJ。想睇夜景又唔想迫 Sky36 可以揀。<br/><a href="https://www.google.com/maps/search/?api=1&query=The%20Roof%20-%20Da%20Nang%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d1</styleUrl>
+      <Point><coordinates>108.2460466,16.06753,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Son Tra Night Market 山茶夜市 ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>龍橋橋頭，Mai Hắc Đế。約 17:00–24:00。海鮮燒烤、小食、手信；D1 20:45 行完龍橋入去行 20 分鐘，再 Grab 去 The Roof。<br/><a href="https://www.google.com/maps/search/?api=1&query=Son%20Tra%20Night%20Market%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d1</styleUrl>
+      <Point><coordinates>108.2314038,16.0649429,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+</Document></kml>

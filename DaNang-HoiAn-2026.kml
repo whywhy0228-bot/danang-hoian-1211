@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
   <name>峴港・會安 2026/12/7-11</name>
-  <description>由 19 條 IG reel 抽出嘅地點。★=必去 ★★=推薦 ★★★=唔去唔得</description>
+  <description>由 IG reels、Google Maps 同官方網站核實嘅地點。★=必去 ★★=推薦 ★★★=唔去唔得</description>
   <Style id="s_d1">
     <IconStyle><color>ffc0e07e</color><scale>1.0</scale>
       <Icon><href>http://maps.google.com/mapfiles/kml/paddle/green-blank.png</href></Icon>
@@ -187,7 +187,7 @@
       <Point><coordinates>108.2461281,16.0738647,0</coordinates></Point>
     </Placemark>
   </Folder>
-  <Folder><name>D3 12/9 美山→會安</name>
+  <Folder><name>D3 12/9 峴港→會安</name>
     <Placemark>
       <name>Mỹ Sơn Sanctuary 美山聖地 ★★★</name>
       <description><![CDATA[<b>My Son</b><br/>占婆遺址，6:00-17:00，國際遊客門票 150k VND。8:00-9:30 去最好，唔熱又少團。由峴港去約 1 小時 10 分。<br/><a href="https://www.google.com/maps/search/?api=1&query=M%E1%BB%B9%20S%C6%A1n%20Sanctuary%2C%20Duy%20Xuy%C3%AAn%2C%20Qu%E1%BA%A3ng%20Nam%2C%20Vietnam">Open in Google Maps</a>]]></description>

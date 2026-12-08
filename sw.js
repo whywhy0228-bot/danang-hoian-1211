@@ -1,6 +1,6 @@
 /* 峴港會安離線快取：所有頁面 + PDF + KML/CSV。
    Vietnam 訊號死角（美山、五行山、飛機上）照睇。改版時只改 CACHE 版本號。 */
-const CACHE = 'danang-hoian-v39';
+const CACHE = 'danang-hoian-v40';
 const ASSETS = [
   './',
   'index.html',
@@ -22,6 +22,7 @@ const ASSETS = [
   'DaNang-HoiAn-D4.kml',
   'DaNang-HoiAn-D5.kml',
   'DaNang-HoiAn-2026.csv',
+  'DaNang-NonViet-Food.kml',
   '%E5%B3%B4%E6%B8%AF%E6%9C%83%E5%AE%89-%E6%94%BB%E7%95%A5.pdf'
 ];
 

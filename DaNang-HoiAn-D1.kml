@@ -33,6 +33,12 @@
     </IconStyle>
     <LabelStyle><scale>0.8</scale></LabelStyle>
   </Style>
+  <Style id="s_d6">
+    <IconStyle><color>ffa34fff</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/pink-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
   <Style id="s_d0">
     <IconStyle><color>ffada39a</color><scale>1.0</scale>
       <Icon><href>http://maps.google.com/mapfiles/kml/paddle/gray-blank.png</href></Icon>
@@ -42,13 +48,13 @@
   <Folder><name>D1 12/7 峴港</name>
     <Placemark>
       <name>Bếp Cuốn Đà Nẵng ★★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>31-33 Trần Bạch Đằng。MICHELIN Selected 2025/26 越南家常菜，3 條 reel 都推。**10:30–21:00**（Google Maps 2026/12/5；19:00 入座冇問題）。電話 0702 689 989（+84 702 689 989）。人均 &lt;HK$100。蒜香牛油蝦必點。碌卡收手續費，帶現金。**唔好訂錯 Sài Gòn 分店（76 Võ Văn Tần）。**<br/><a href="https://www.google.com/maps/search/?api=1&query=B%E1%BA%BFp%20Cu%E1%BB%91n%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%2031-33%20Tr%E1%BA%A7n%20B%E1%BA%A1ch%20%C4%90%E1%BA%B1ng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Da Nang</b><br/>31-33 Trần Bạch Đằng。MICHELIN Selected 2025/26 越南家常菜，3 條 reel 都推。10:30–21:00（Google Maps 2026/12/5；19:00 入座冇問題）。電話 0702 689 989（+84 702 689 989）。人均 &lt;HK$100。蒜香牛油蝦必點。碌卡收手續費，帶現金。唔好訂錯 Sài Gòn 分店（76 Võ Văn Tần）。<br/><a href="https://www.google.com/maps/search/?api=1&query=B%E1%BA%BFp%20Cu%E1%BB%91n%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%2031-33%20Tr%E1%BA%A7n%20B%E1%BA%A1ch%20%C4%90%E1%BA%B1ng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d1</styleUrl>
       <Point><coordinates>108.245227,16.057878,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>Bánh mỳ Bà Lan ★★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>62 Trưng Nữ Vương。越南法包名店，營業至 23:00。**Google 只有 4.1 分／937 評價**，唔再排入時間表，想食先當後備。<br/><a href="https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20m%E1%BB%B3%20B%C3%A0%20Lan%2C%2062%20Tr%C6%B0ng%20N%E1%BB%AF%20V%C6%B0%C6%A1ng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Da Nang</b><br/>62 Trưng Nữ Vương。越南法包名店，營業至 23:00。Google 只有 4.1 分／937 評價，唔再排入時間表，想食先當後備。<br/><a href="https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20m%E1%BB%B3%20B%C3%A0%20Lan%2C%2062%20Tr%C6%B0ng%20N%E1%BB%AF%20V%C6%B0%C6%A1ng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d1</styleUrl>
       <Point><coordinates>108.2218,16.059632,0</coordinates></Point>
     </Placemark>
@@ -72,7 +78,7 @@
     </Placemark>
     <Placemark>
       <name>Tân Coffee（248 Hồ Nghinh） ★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>248 Hồ Nghinh（安海郡）。順化過江龍 tan. 分店，**Google 4.2 分／1,295 評價**，08:00–22:00，鹽咖啡 35k、椰子咖啡 49k。酒店行路 25 分鐘／Grab 6 分鐘。另一間喺 10 Nguyễn Thiện Thuật（海洲郡）。<br/><a href="https://www.google.com/maps/search/?api=1&query=T%C3%A2n%20Coffee%2C%20248%20H%E1%BB%93%20Nghinh%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Da Nang</b><br/>248 Hồ Nghinh（安海郡）。順化過江龍 tan. 分店，Google 4.2 分／1,295 評價，08:00–22:00，鹽咖啡 35k、椰子咖啡 49k。酒店行路 25 分鐘／Grab 6 分鐘。另一間喺 10 Nguyễn Thiện Thuật（海洲郡）。<br/><a href="https://www.google.com/maps/search/?api=1&query=T%C3%A2n%20Coffee%2C%20248%20H%E1%BB%93%20Nghinh%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d1</styleUrl>
       <Point><coordinates>108.243072,16.065935,0</coordinates></Point>
     </Placemark>
@@ -90,13 +96,13 @@
     </Placemark>
     <Placemark>
       <name>Nhà An - Vietnamese local food ★★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>101 Hồ Nghinh。**4.8 分／4,426 評價**，10:00–23:00。越南菜＋素食，落地第一餐首選；離 Le Sands 1.4 公里（Grab 6 分鐘）。<br/><a href="https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20An%20-%20Vietnamese%20local%20food%2C%20101%20H%E1%BB%93%20Nghinh%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Da Nang</b><br/>101 Hồ Nghinh。4.8 分／4,426 評價，10:00–23:00。越南菜＋素食，落地第一餐首選；離 Le Sands 1.4 公里（Grab 6 分鐘）。<br/><a href="https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20An%20-%20Vietnamese%20local%20food%2C%20101%20H%E1%BB%93%20Nghinh%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d1</styleUrl>
       <Point><coordinates>108.2430715,16.0749852,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>The Roof - Da Nang ★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>**4.8 分／2,104 評價**，14:00–01:30。天台 bar，2.09 公里；D1 21:00 可選，星期一冇 DJ。想睇夜景又唔想迫 Sky36 可以揀。<br/><a href="https://www.google.com/maps/search/?api=1&query=The%20Roof%20-%20Da%20Nang%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Da Nang</b><br/>4.8 分／2,104 評價，14:00–01:30。天台 bar，2.09 公里；D1 21:00 可選，星期一冇 DJ。想睇夜景又唔想迫 Sky36 可以揀。<br/><a href="https://www.google.com/maps/search/?api=1&query=The%20Roof%20-%20Da%20Nang%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d1</styleUrl>
       <Point><coordinates>108.2460466,16.06753,0</coordinates></Point>
     </Placemark>

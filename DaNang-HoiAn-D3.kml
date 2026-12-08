@@ -33,6 +33,12 @@
     </IconStyle>
     <LabelStyle><scale>0.8</scale></LabelStyle>
   </Style>
+  <Style id="s_d6">
+    <IconStyle><color>ffa34fff</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/pink-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
   <Style id="s_d0">
     <IconStyle><color>ffada39a</color><scale>1.0</scale>
       <Icon><href>http://maps.google.com/mapfiles/kml/paddle/gray-blank.png</href></Icon>
@@ -48,13 +54,13 @@
     </Placemark>
     <Placemark>
       <name>The Hangart（手工藝工作坊） ★★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>KM0 Thanh Niên／Lạc Long Quân, Điện Bàn Đông（The Luxury Collection Danang 內）。Café／參觀 07:00 起、工作坊 09:30 起、18:00 關門。**要網上預約**：thehangart.com/booking（email 確認）／booking@thehangart.com／+84 866 411 579。15 種工作坊，價錢未計 8% VAT：**Dầu Gió 精油＋藥草泡腳＋按摩 90′ 555k**（我哋揀呢個）、薑／艾草膏＋泡腳＋按摩 90′ 555k、天然染 780k、藍染 950k、木版畫 395k、陶藝 395–555k、造紙＋筆記簿 555k、手繡 555k、漆畫 670k、木作 555–670k、草本皂 555k、紙燈籠 555–655k、咖啡＋畫 395k、馬賽克 285–395k。<br/><a href="https://www.google.com/maps/search/?api=1&query=The%20Hangart%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Da Nang</b><br/>KM0 Thanh Niên／Lạc Long Quân, Điện Bàn Đông（The Luxury Collection Danang 內）。Café／參觀 07:00 起、工作坊 09:30 起、18:00 關門。要網上預約：thehangart.com/booking（email 確認）／booking@thehangart.com／+84 866 411 579。15 種工作坊，價錢未計 8% VAT：Dầu Gió 精油＋藥草泡腳＋按摩 90′ 555k（我哋揀呢個）、薑／艾草膏＋泡腳＋按摩 90′ 555k、天然染 780k、藍染 950k、木版畫 395k、陶藝 395–555k、造紙＋筆記簿 555k、手繡 555k、漆畫 670k、木作 555–670k、草本皂 555k、紙燈籠 555–655k、咖啡＋畫 395k、馬賽克 285–395k。<br/><a href="https://www.google.com/maps/search/?api=1&query=The%20Hangart%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d3</styleUrl>
       <Point><coordinates>108.2871827,15.9646538,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>Morning Glory Signature ★★</name>
-      <description><![CDATA[<b>Hoi An</b><br/>41 Nguyễn Phúc Chu。**4.5 分／2,115 評價**，會安最出名餐廳之一，三層唔使等位。高樓麵同白玫瑰餃子一般，其他越南菜好食。<br/><a href="https://www.google.com/maps/search/?api=1&query=Morning%20Glory%20Signature%2C%2041%20Nguy%E1%BB%85n%20Ph%C3%BAc%20Chu%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Hoi An</b><br/>41 Nguyễn Phúc Chu。4.5 分／2,115 評價，會安最出名餐廳之一，三層唔使等位。高樓麵同白玫瑰餃子一般，其他越南菜好食。<br/><a href="https://www.google.com/maps/search/?api=1&query=Morning%20Glory%20Signature%2C%2041%20Nguy%E1%BB%85n%20Ph%C3%BAc%20Chu%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d3</styleUrl>
       <Point><coordinates>108.326061,15.875966,0</coordinates></Point>
     </Placemark>
@@ -66,67 +72,67 @@
     </Placemark>
     <Placemark>
       <name>椰子船 Cẩm Thanh ★★★</name>
-      <description><![CDATA[<b>Hoi An</b><br/>Rừng Dừa Bảy Mẫu（椰林七畝）。船費約 150k／隻（2 人、45 分鐘）／180k（60 分鐘），森林入場 30k／人。**價錢係 reel 數，營運商好多間、官網無公開價，當參考、現場為準。**加錢玩 60 秒自轉。黃昏去最靚。<br/><a href="https://www.google.com/maps/search/?api=1&query=C%E1%BA%A9m%20Thanh%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Hoi An</b><br/>Rừng Dừa Bảy Mẫu（椰林七畝）。船費約 150k／隻（2 人、45 分鐘）／180k（60 分鐘），森林入場 30k／人。價錢係 reel 數，營運商好多間、官網無公開價，當參考、現場為準。加錢玩 60 秒自轉。黃昏去最靚。<br/><a href="https://www.google.com/maps/search/?api=1&query=C%E1%BA%A9m%20Thanh%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d3</styleUrl>
       <Point><coordinates>108.376803,15.876106,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>Hoi An Old Town 會安古城 ★★★</name>
-      <description><![CDATA[<b>Hoi An</b><br/>入古鎮費：**120k＝古鎮＋5 個景點；80k＝古鎮＋3 個景點**（2026/8/10 起每景點 20k；純行街、食飯、購物唔使買）。夜晚燈籠全開，懷河放水燈。注意：農曆 14 號嘅「燈籠節」係 12/22，你唔啱；12/3-6 嘅國際燈籠節都完咗。<br/><a href="https://www.google.com/maps/search/?api=1&query=Hoi%20An%20Old%20Town%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Hoi An</b><br/>入古鎮費：120k＝古鎮＋5 個景點；80k＝古鎮＋3 個景點（2026/8/10 起每景點 20k；純行街、食飯、購物唔使買）。夜晚燈籠全開，懷河放水燈。注意：農曆 14 號嘅「燈籠節」係 12/22，你唔啱；12/3-6 嘅國際燈籠節都完咗。<br/><a href="https://www.google.com/maps/search/?api=1&query=Hoi%20An%20Old%20Town%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d3</styleUrl>
       <Point><coordinates>108.328663,15.877129,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>Da Bao Real Leather Hoi An ★★★</name>
-      <description><![CDATA[<b>Hoi An</b><br/>30 Trần Phú。**5.0 分／4,096 評價**（TripAdvisor）。手袋、銀包、皮帶、鞋，款式最多；古城步行 3 分鐘。08:00 起。<br/><a href="https://www.google.com/maps/search/?api=1&query=Da%20Bao%20Real%20Leather%20Hoi%20An%2C%2030%20Tr%E1%BA%A7n%20Ph%C3%BA%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Hoi An</b><br/>30 Trần Phú。5.0 分／4,096 評價（TripAdvisor）。手袋、銀包、皮帶、鞋，款式最多；古城步行 3 分鐘。08:00 起。<br/><a href="https://www.google.com/maps/search/?api=1&query=Da%20Bao%20Real%20Leather%20Hoi%20An%2C%2030%20Tr%E1%BA%A7n%20Ph%C3%BA%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d3</styleUrl>
       <Point><coordinates>108.3297,15.8771,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>Song Leather ★★★</name>
-      <description><![CDATA[<b>Hoi An</b><br/>49 Trần Phú。**4.8 分／1,110 評價**（TripAdvisor）。訂製鞋、袋，24 小時起貨；同 Da Bao 隔幾間舖，可以一次過比較。09:00 起。<br/><a href="https://www.google.com/maps/search/?api=1&query=Song%20Leather%2C%2049%20Tr%E1%BA%A7n%20Ph%C3%BA%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Hoi An</b><br/>49 Trần Phú。4.8 分／1,110 評價（TripAdvisor）。訂製鞋、袋，24 小時起貨；同 Da Bao 隔幾間舖，可以一次過比較。09:00 起。<br/><a href="https://www.google.com/maps/search/?api=1&query=Song%20Leather%2C%2049%20Tr%E1%BA%A7n%20Ph%C3%BA%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d3</styleUrl>
       <Point><coordinates>108.330187,15.877313,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>Thang Shoes Shop ★★</name>
-      <description><![CDATA[<b>Hoi An</b><br/>352 Nguyễn Duy Hiệu。**4.9 分**。訂製鞋、皮褸、銀包、袋，12–24 小時起貨；古城東邊行 8 分鐘。08:30 起。<br/><a href="https://www.google.com/maps/search/?api=1&query=Thang%20Shoes%20Shop%2C%20352%20Nguy%E1%BB%85n%20Duy%20Hi%E1%BB%87u%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Hoi An</b><br/>352 Nguyễn Duy Hiệu。4.9 分。訂製鞋、皮褸、銀包、袋，12–24 小時起貨；古城東邊行 8 分鐘。08:30 起。<br/><a href="https://www.google.com/maps/search/?api=1&query=Thang%20Shoes%20Shop%2C%20352%20Nguy%E1%BB%85n%20Duy%20Hi%E1%BB%87u%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d3</styleUrl>
       <Point><coordinates>108.334437,15.878063,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>CATS Shoe Shop ★★</name>
-      <description><![CDATA[<b>Hoi An</b><br/>46 Trần Hưng Đạo。**4.7 分**。20 多年訂製鞋經驗，鞋同袋都做；古城北邊行 5 分鐘。08:00 起。<br/><a href="https://www.google.com/maps/search/?api=1&query=CATS%20Shoe%20Shop%2C%2046%20Tr%E1%BA%A7n%20H%C6%B0ng%20%C4%90%E1%BA%A1o%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Hoi An</b><br/>46 Trần Hưng Đạo。4.7 分。20 多年訂製鞋經驗，鞋同袋都做；古城北邊行 5 分鐘。08:00 起。<br/><a href="https://www.google.com/maps/search/?api=1&query=CATS%20Shoe%20Shop%2C%2046%20Tr%E1%BA%A7n%20H%C6%B0ng%20%C4%90%E1%BA%A1o%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d3</styleUrl>
       <Point><coordinates>108.327438,15.879938,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>LiA Hoi An ★★</name>
-      <description><![CDATA[<b>Hoi An</b><br/>K282 Hùng Vương。**4.9 分**。皮革＋桑蠶絲，設計感高檔，手袋／小皮具；古城西邊 Grab 5 分鐘。<br/><a href="https://www.google.com/maps/search/?api=1&query=LiA%20Hoi%20An%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Hoi An</b><br/>K282 Hùng Vương。4.9 分。皮革＋桑蠶絲，設計感高檔，手袋／小皮具；古城西邊 Grab 5 分鐘。<br/><a href="https://www.google.com/maps/search/?api=1&query=LiA%20Hoi%20An%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d3</styleUrl>
       <Point><coordinates>108.308562,15.880813,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>RUSTY VINTAGE 2HAND STORE ★★</name>
-      <description><![CDATA[<b>Hoi An</b><br/>269 Nguyễn Duy Hiệu。**5.0 分**。古著／二手，男女裝、外套、牛仔；開到 22:00，啱夜晚行完古城去。<br/><a href="https://www.google.com/maps/search/?api=1&query=RUSTY%20VINTAGE%202HAND%20STORE%2C%20269%20Nguy%E1%BB%85n%20Duy%20Hi%E1%BB%87u%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Hoi An</b><br/>269 Nguyễn Duy Hiệu。5.0 分。古著／二手，男女裝、外套、牛仔；開到 22:00，啱夜晚行完古城去。<br/><a href="https://www.google.com/maps/search/?api=1&query=RUSTY%20VINTAGE%202HAND%20STORE%2C%20269%20Nguy%E1%BB%85n%20Duy%20Hi%E1%BB%87u%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d3</styleUrl>
       <Point><coordinates>108.335938,15.878063,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>TALO 2HAND ★★</name>
-      <description><![CDATA[<b>Hoi An</b><br/>94 Huyền Trân Công Chúa。**4.9 分**。古著＋二手，女裝為主，價錢本地；古城東邊行 10 分鐘。08:00 起。<br/><a href="https://www.google.com/maps/search/?api=1&query=TALO%202HAND%2C%2094%20Huy%E1%BB%81n%20Tr%C3%A2n%20C%C3%B4ng%20Ch%C3%BAa%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Hoi An</b><br/>94 Huyền Trân Công Chúa。4.9 分。古著＋二手，女裝為主，價錢本地；古城東邊行 10 分鐘。08:00 起。<br/><a href="https://www.google.com/maps/search/?api=1&query=TALO%202HAND%2C%2094%20Huy%E1%BB%81n%20Tr%C3%A2n%20C%C3%B4ng%20Ch%C3%BAa%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d3</styleUrl>
       <Point><coordinates>108.343187,15.876313,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>Nikko 2hand shop ★★</name>
-      <description><![CDATA[<b>Hoi An</b><br/>56 Đỗ Đăng Tuyến。**4.9 分**。古著二手，近 Ba Le 市場，本地價，唔係遊客價；古城東邊行 12 分鐘。09:00 起。<br/><a href="https://www.google.com/maps/search/?api=1&query=Nikko%202hand%20shop%2C%2056%20%C4%90%E1%BB%97%20%C4%90%C4%83ng%20Tuy%E1%BA%BFn%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Hoi An</b><br/>56 Đỗ Đăng Tuyến。4.9 分。古著二手，近 Ba Le 市場，本地價，唔係遊客價；古城東邊行 12 分鐘。09:00 起。<br/><a href="https://www.google.com/maps/search/?api=1&query=Nikko%202hand%20shop%2C%2056%20%C4%90%E1%BB%97%20%C4%90%C4%83ng%20Tuy%E1%BA%BFn%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d3</styleUrl>
       <Point><coordinates>108.348812,15.882313,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>Market Bar - Market Terrace ★★</name>
-      <description><![CDATA[<b>Hoi An</b><br/>會安河邊。**4.7 分／1,069 評價**，16:00–23:00。D3 食完飯行過去，早收。<br/><a href="https://www.google.com/maps/search/?api=1&query=Market%20Bar%20-%20Market%20Terrace%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Hoi An</b><br/>會安河邊。4.7 分／1,069 評價，16:00–23:00。D3 食完飯行過去，早收。<br/><a href="https://www.google.com/maps/search/?api=1&query=Market%20Bar%20-%20Market%20Terrace%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d3</styleUrl>
       <Point><coordinates>108.3327747,15.8767267,0</coordinates></Point>
     </Placemark>
@@ -138,7 +144,7 @@
     </Placemark>
     <Placemark>
       <name>Bảo tàng Điêu khắc Chăm 占婆博物館 ★★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>02 đường 2 Tháng 9。**7:00–17:00 每日**，門票 **60k**（官網 2026 價，外國人同價）。占婆王國石雕，室內有冷氣，1 小時行完。落雨最佳 backup。<br/><a href="https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o%20t%C3%A0ng%20%C4%90i%C3%AAu%20kh%E1%BA%AFc%20Ch%C4%83m%2C%2002%20%C4%91%C6%B0%E1%BB%9Dng%202%20Th%C3%A1ng%209%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Da Nang</b><br/>02 đường 2 Tháng 9。7:00–17:00 每日，門票 60k（官網 2026 價，外國人同價）。占婆王國石雕，室內有冷氣，1 小時行完。落雨最佳 backup。<br/><a href="https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o%20t%C3%A0ng%20%C4%90i%C3%AAu%20kh%E1%BA%AFc%20Ch%C4%83m%2C%2002%20%C4%91%C6%B0%E1%BB%9Dng%202%20Th%C3%A1ng%209%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d3</styleUrl>
       <Point><coordinates>108.223084,16.060121,0</coordinates></Point>
     </Placemark>

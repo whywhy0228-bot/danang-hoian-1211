@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>🍕 非越南菜（12/8 想食）</name>
+  <description>由 IG reels、Google Maps 同官方網站核實嘅地點。★=必去 ★★=推薦 ★★★=唔去唔得</description>
+  <Style id="s_d1">
+    <IconStyle><color>ffc0e07e</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/green-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d2">
+    <IconStyle><color>ff66d1ff</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/yellow-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d3">
+    <IconStyle><color>ffffb88f</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/blue-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d4">
+    <IconStyle><color>ff7a9fff</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/orange-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d5">
+    <IconStyle><color>ffff9bc7</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d6">
+    <IconStyle><color>ffa34fff</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/pink-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Style id="s_d0">
+    <IconStyle><color>ffada39a</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/gray-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
+  <Folder><name>🍕 非越南菜（12/8 想食）</name>
+    <Placemark>
+      <name>Pizza 4P&#x27;s Indochina ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>74 Bạch Đằng（Indochina Mall）。4.9 分／14,771 評價（Google Maps 2026/12/8）。11:00–22:00，電話 +84 1900 6043，pizza4ps.com 可訂位。日籍創辦、自家製芝士；burrata、蟹肉意粉、雙拼 pizza 招牌。離 Le Sands 3.1 km，Grab 10 分鐘。同 Onda（142 Bạch Đằng）同一條街。<br/><a href="https://www.google.com/maps/search/?api=1&query=Pizza%204P%27s%20Indochina%2C%2074%20B%E1%BA%A1ch%20%C4%90%E1%BA%B1ng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d6</styleUrl>
+      <Point><coordinates>108.2249075,16.0700193,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Le Comptoir ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>16 Chế Lan Viên。4.9 分／2,548 評價（Google Maps 2026/12/8）。法國 fine dining，Michelin Guide 入選、Robb Report 越南 Top 25 2026；Chef Olivier Corti 每月換菜單。17:00 開，tablecheck.com 訂位，電話 +84 708 040 560。離 Le Sands 4.9 km。<br/><a href="https://www.google.com/maps/search/?api=1&query=Le%20Comptoir%2C%2016%20Ch%E1%BA%BF%20Lan%20Vi%C3%AAn%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d6</styleUrl>
+      <Point><coordinates>108.2454296,16.0426746,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Gypsy Rooftop Restaurant &amp; Bar ★★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>10 樓，20 Đống Đa（New Orient Hotel 頂樓）。4.9 分／2,635 評價（Google Maps 2026/12/8）。17:00 開，電話 +84 767 194 074，thegypsydng.com 訂位。現代地中海菜，米芝蓮入選法籍主廚 Olivier Corti；天台睇峴港夜景。離 Le Sands 3.0 km。<br/><a href="https://www.google.com/maps/search/?api=1&query=Gypsy%20Rooftop%20Restaurant%20%26%20Bar%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d6</styleUrl>
+      <Point><coordinates>108.22085,16.0825896,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Butcher Steak ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>64 Lê Quang Đạo。4.8 分／3,021 評價（Google Maps 2026/12/8）。扒房，開到 22:00，可以網上訂位。離 Le Sands 3.9 km。<br/><a href="https://www.google.com/maps/search/?api=1&query=Butcher%20Steak%2C%2064%20L%C3%AA%20Quang%20%C4%90%E1%BA%A1o%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d6</styleUrl>
+      <Point><coordinates>108.2451972,16.050876,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>HANMAEUM BBQ Đà Nẵng ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>120 Phạm Văn Đồng, An Hải。4.9 分／1,169 評價（Google Maps 2026/12/8）。韓式燒肉，11:00 開，電話 +84 328 881 770。離酒店只 2.2 km，係呢批之中最近。<br/><a href="https://www.google.com/maps/search/?api=1&query=HANMAEUM%20BBQ%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20120%20Ph%E1%BA%A1m%20V%C4%83n%20%C4%90%E1%BB%93ng%2C%20An%20H%E1%BA%A3i%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d6</styleUrl>
+      <Point><coordinates>108.2354354,16.0708461,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Kanpai Izakaya &amp; Sushi ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>92-94-96 Đỗ Bá。4.9 分／2,455 評價（Google Maps 2026/12/8）。日本居酒屋＋壽司，An Thượng 食街。離 Le Sands 3.9 km。<br/><a href="https://www.google.com/maps/search/?api=1&query=Kanpai%20Izakaya%20%26%20Sushi%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d6</styleUrl>
+      <Point><coordinates>108.2443053,16.0511965,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Casa Loco Da Nang（墨西哥） ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>75 Lê Quang Đạo。4.7 分／777 評價（Google Maps 2026/12/8）。11:00–22:00，電話 +84 934 876 075。逢星期二 Taco Tuesday，taco 50k 一個（店家公開 post）。離 Le Sands 3.7 km。<br/><a href="https://www.google.com/maps/search/?api=1&query=Casa%20Loco%20Da%20Nang%2C%2075%20L%C3%AA%20Quang%20%C4%90%E1%BA%A1o%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d6</styleUrl>
+      <Point><coordinates>108.2446447,16.0535929,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Burger House Da Nang ★★</name>
+      <description><![CDATA[<b>Da Nang</b><br/>253 Đình Nghệ, An Hải。4.8 分／7,939 評價（Google Maps 2026/12/8）。開到 23:30，宵夜首選，電話 +84 908 016 676。離 Le Sands 2.3 km。<br/><a href="https://www.google.com/maps/search/?api=1&query=Burger%20House%20Da%20Nang%2C%20253%20%C4%90%C3%ACnh%20Ngh%E1%BB%87%2C%20An%20H%E1%BA%A3i%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <styleUrl>#s_d6</styleUrl>
+      <Point><coordinates>108.2358996,16.0695016,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+</Document></kml>

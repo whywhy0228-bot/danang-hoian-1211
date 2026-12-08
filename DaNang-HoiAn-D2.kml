@@ -33,6 +33,12 @@
     </IconStyle>
     <LabelStyle><scale>0.8</scale></LabelStyle>
   </Style>
+  <Style id="s_d6">
+    <IconStyle><color>ffa34fff</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/pink-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
   <Style id="s_d0">
     <IconStyle><color>ffada39a</color><scale>1.0</scale>
       <Icon><href>http://maps.google.com/mapfiles/kml/paddle/gray-blank.png</href></Icon>
@@ -66,7 +72,7 @@
     </Placemark>
     <Placemark>
       <name>Onda Signature Massage ★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>142 Bạch Đằng，漢市場行 2 分鐘。90 分鐘 **600k（足按）／750k（香薰）**（官網 2026/12/5）；10:00–12:30 happy hour 7 折。2 人同行送單程接送。至少提前一星期預約。<br/><a href="https://www.google.com/maps/search/?api=1&query=Onda%20Signature%20Massage%2C%20142%20B%E1%BA%A1ch%20%C4%90%E1%BA%B1ng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Da Nang</b><br/>142 Bạch Đằng，漢市場行 2 分鐘。90 分鐘 600k（足按）／750k（香薰）（官網 2026/12/5）；10:00–12:30 happy hour 7 折。2 人同行送單程接送。至少提前一星期預約。<br/><a href="https://www.google.com/maps/search/?api=1&query=Onda%20Signature%20Massage%2C%20142%20B%E1%BA%A1ch%20%C4%90%E1%BA%B1ng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d2</styleUrl>
       <Point><coordinates>108.2247,16.0677,0</coordinates></Point>
     </Placemark>
@@ -96,7 +102,7 @@
     </Placemark>
     <Placemark>
       <name>Nhà hàng Mr.Anh ★★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>340 Ông Ích Khiêm, Thanh Khê。4.8 分，**10:30–20:00**（Maps 2026/12/5），本地越菜，多家庭客，環境樸實。+84 934 951 751。兩人大約 HK$300-400。<br/><a href="https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20h%C3%A0ng%20Mr.Anh%2C%20340%20%C3%94ng%20%C3%8Dch%20Khi%C3%AAm%2C%20Thanh%20Kh%C3%AA%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Da Nang</b><br/>340 Ông Ích Khiêm, Thanh Khê。4.8 分，10:30–20:00（Maps 2026/12/5），本地越菜，多家庭客，環境樸實。+84 934 951 751。兩人大約 HK$300-400。<br/><a href="https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20h%C3%A0ng%20Mr.Anh%2C%20340%20%C3%94ng%20%C3%8Dch%20Khi%C3%AAm%2C%20Thanh%20Kh%C3%AA%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d2</styleUrl>
       <Point><coordinates>108.213784,16.067769,0</coordinates></Point>
     </Placemark>
@@ -114,7 +120,7 @@
     </Placemark>
     <Placemark>
       <name>Malibu Beach Club ★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>Võ Nguyên Giáp 海邊。**4.8 分／2,451 評價**，07:00–02:00。離 Le Sands 1.39 公里（行 17 分鐘／Grab 5 分鐘），D2 夜晚首選。<br/><a href="https://www.google.com/maps/search/?api=1&query=Malibu%20Beach%20Club%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Da Nang</b><br/>Võ Nguyên Giáp 海邊。4.8 分／2,451 評價，07:00–02:00。離 Le Sands 1.39 公里（行 17 分鐘／Grab 5 分鐘），D2 夜晚首選。<br/><a href="https://www.google.com/maps/search/?api=1&query=Malibu%20Beach%20Club%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d2</styleUrl>
       <Point><coordinates>108.2461281,16.0738647,0</coordinates></Point>
     </Placemark>

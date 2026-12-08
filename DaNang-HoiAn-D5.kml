@@ -33,6 +33,12 @@
     </IconStyle>
     <LabelStyle><scale>0.8</scale></LabelStyle>
   </Style>
+  <Style id="s_d6">
+    <IconStyle><color>ffa34fff</color><scale>1.0</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/paddle/pink-blank.png</href></Icon>
+    </IconStyle>
+    <LabelStyle><scale>0.8</scale></LabelStyle>
+  </Style>
   <Style id="s_d0">
     <IconStyle><color>ffada39a</color><scale>1.0</scale>
       <Icon><href>http://maps.google.com/mapfiles/kml/paddle/gray-blank.png</href></Icon>
@@ -42,7 +48,7 @@
   <Folder><name>D5 12/11 會安→機場</name>
     <Placemark>
       <name>Nhà thờ Đà Nẵng 粉紅教堂 ★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>156 Trần Phú。開放：星期一至六 **08:00–11:30 / 13:30–16:30**，星期日唔開（Maps 2026/12/5）打卡 15 分鐘夠。<br/><a href="https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20th%E1%BB%9D%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20156%20Tr%E1%BA%A7n%20Ph%C3%BA%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Da Nang</b><br/>156 Trần Phú。開放：星期一至六 08:00–11:30 / 13:30–16:30，星期日唔開（Maps 2026/12/5）打卡 15 分鐘夠。<br/><a href="https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20th%E1%BB%9D%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20156%20Tr%E1%BA%A7n%20Ph%C3%BA%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d5</styleUrl>
       <Point><coordinates>108.223058,16.066683,0</coordinates></Point>
     </Placemark>
@@ -53,14 +59,8 @@
       <Point><coordinates>108.213469,16.066738,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>Pizza 4P&#x27;s ★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>打卡 pizza，多人排隊。想食就要早啲去。<br/><a href="https://www.google.com/maps/search/?api=1&query=Pizza%204P%27s%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
-      <styleUrl>#s_d5</styleUrl>
-      <Point><coordinates>108.224885,16.06985,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
       <name>Bún Bò Bà Rơi ★★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>5 Phan Thành Tài, Hòa Cường。MICHELIN Bib Gourmand 2026，06:00–21:00，35–55k 一碗。**Google 只有 4.4 分／577 評價**，已由 cô My（4.8／1,385）取代，留作後備。<br/><a href="https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20B%C3%B2%20B%C3%A0%20R%C6%A1i%2C%205%20Phan%20Th%C3%A0nh%20T%C3%A0i%2C%20H%C3%B2a%20C%C6%B0%E1%BB%9Dng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Da Nang</b><br/>5 Phan Thành Tài, Hòa Cường。MICHELIN Bib Gourmand 2026，06:00–21:00，35–55k 一碗。Google 只有 4.4 分／577 評價，已由 cô My（4.8／1,385）取代，留作後備。<br/><a href="https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20B%C3%B2%20B%C3%A0%20R%C6%A1i%2C%205%20Phan%20Th%C3%A0nh%20T%C3%A0i%2C%20H%C3%B2a%20C%C6%B0%E1%BB%9Dng%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d5</styleUrl>
       <Point><coordinates>108.22144,16.05369,0</coordinates></Point>
     </Placemark>
@@ -78,19 +78,19 @@
     </Placemark>
     <Placemark>
       <name>Cơm Gà Hương（Sica 巷） ★★</name>
-      <description><![CDATA[<b>Hoi An</b><br/>56/16 Lê Lợi（Sica 巷入面）。**Google 3.4 分／82 評價**，已由 Cơm Gà 561/2（4.8／432）取代。薑黃雞飯 35-50k，10:30-14:00／16:30-22:00。 reel 話排隊人多；Google 3.4 分（巷仔檔評價兩極），當小食試，唔好當正餐。<br/><a href="https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20G%C3%A0%20H%C6%B0%C6%A1ng%2C%2056/16%20L%C3%AA%20L%E1%BB%A3i%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Hoi An</b><br/>56/16 Lê Lợi（Sica 巷入面）。Google 3.4 分／82 評價，已由 Cơm Gà 561/2（4.8／432）取代。薑黃雞飯 35-50k，10:30-14:00／16:30-22:00。 reel 話排隊人多；Google 3.4 分（巷仔檔評價兩極），當小食試，唔好當正餐。<br/><a href="https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20G%C3%A0%20H%C6%B0%C6%A1ng%2C%2056/16%20L%C3%AA%20L%E1%BB%A3i%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d5</styleUrl>
       <Point><coordinates>108.3280336,15.8778279,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>Cơm Gà Hội An 561/2 ★★</name>
-      <description><![CDATA[<b>Hoi An</b><br/>會安古城北。**4.8 分／432 評價**，11:00–22:15。薑黃雞飯，取代 3.4 分嘅 Cơm Gà Hương。<br/><a href="https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20G%C3%A0%20H%E1%BB%99i%20An%20561/2%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Hoi An</b><br/>會安古城北。4.8 分／432 評價，11:00–22:15。薑黃雞飯，取代 3.4 分嘅 Cơm Gà Hương。<br/><a href="https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20G%C3%A0%20H%E1%BB%99i%20An%20561/2%2C%20H%E1%BB%99i%20An%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d5</styleUrl>
       <Point><coordinates>108.3253264,15.8823018,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>Quán Bún Bò huế cô My ★★★</name>
-      <description><![CDATA[<b>Da Nang</b><br/>峴港 Hải Châu。**4.8 分／1,385 評價**，06:00–16:00／17:30–24:00。順化牛肉麵，取代 4.4 分嘅 Bà Rơi。<br/><a href="https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20B%C3%BAn%20B%C3%B2%20hu%E1%BA%BF%20c%C3%B4%20My%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
+      <description><![CDATA[<b>Da Nang</b><br/>峴港 Hải Châu。4.8 分／1,385 評價，06:00–16:00／17:30–24:00。順化牛肉麵，取代 4.4 分嘅 Bà Rơi。<br/><a href="https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20B%C3%BAn%20B%C3%B2%20hu%E1%BA%BF%20c%C3%B4%20My%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam">Open in Google Maps</a>]]></description>
       <styleUrl>#s_d5</styleUrl>
       <Point><coordinates>108.2336902,16.0711349,0</coordinates></Point>
     </Placemark>
